@@ -160,6 +160,7 @@
             this.splitContainer1 = new System.Windows.Forms.SplitContainer();
             this.treeView1 = new System.Windows.Forms.TreeView();
             this.dataGridView1 = new System.Windows.Forms.DataGridView();
+            this.tSbtnDisconnect = new System.Windows.Forms.ToolStripButton();
             this.menuStrip1.SuspendLayout();
             this.tSMain.SuspendLayout();
             this.tSSub.SuspendLayout();
@@ -877,7 +878,8 @@
             this.tSbtnUpload,
             this.tSbtnTransfers,
             this.tSbtnUnlockVault,
-            this.tSbtnLog});
+            this.tSbtnLog,
+            this.tSbtnDisconnect});
             this.tSMain.Location = new System.Drawing.Point(0, 24);
             this.tSMain.Name = "tSMain";
             this.tSMain.Size = new System.Drawing.Size(1154, 59);
@@ -1187,6 +1189,16 @@
             this.dataGridView1.Size = new System.Drawing.Size(887, 434);
             this.dataGridView1.TabIndex = 0;
             // 
+            // tSbtnDisconnect
+            // 
+            this.tSbtnDisconnect.Alignment = System.Windows.Forms.ToolStripItemAlignment.Right;
+            this.tSbtnDisconnect.Image = ((System.Drawing.Image)(resources.GetObject("tSbtnDisconnect.Image")));
+            this.tSbtnDisconnect.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.tSbtnDisconnect.Name = "tSbtnDisconnect";
+            this.tSbtnDisconnect.Size = new System.Drawing.Size(70, 56);
+            this.tSbtnDisconnect.Text = "Disconnect";
+            this.tSbtnDisconnect.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            // 
             // FormMain
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -1351,6 +1363,7 @@
         private System.Windows.Forms.ToolStripButton tSbtnUnlockVault;
         private System.Windows.Forms.ToolStripButton tSbtnLog;
         private System.Windows.Forms.ToolStripSplitButton tSsplbtnEdil;
+        private System.Windows.Forms.ToolStripButton tSbtnDisconnect;
     }
 }
 
