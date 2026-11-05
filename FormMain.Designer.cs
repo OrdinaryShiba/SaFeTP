@@ -128,39 +128,38 @@
             this.helpToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.tSMain = new System.Windows.Forms.ToolStrip();
             this.tSbtnOpenConnection = new System.Windows.Forms.ToolStripButton();
+            this.toolStripSeparator2 = new System.Windows.Forms.ToolStripSeparator();
+            this.toolStripComboBox1 = new System.Windows.Forms.ToolStripComboBox();
+            this.tSsplbtnAction = new System.Windows.Forms.ToolStripSplitButton();
+            this.toolStripSeparator3 = new System.Windows.Forms.ToolStripSeparator();
+            this.tSbtnGetInfo = new System.Windows.Forms.ToolStripButton();
+            this.tSbtnRefresh = new System.Windows.Forms.ToolStripButton();
+            this.toolStripSeparator4 = new System.Windows.Forms.ToolStripSeparator();
+            this.tSsplbtnEdil = new System.Windows.Forms.ToolStripSplitButton();
+            this.tSbtnOpenBrowser = new System.Windows.Forms.ToolStripButton();
+            this.tSbtnOpenSomething = new System.Windows.Forms.ToolStripButton();
+            this.tSbtnNewFolder = new System.Windows.Forms.ToolStripButton();
+            this.tSbtnDelete = new System.Windows.Forms.ToolStripButton();
+            this.toolStripSeparator5 = new System.Windows.Forms.ToolStripSeparator();
+            this.tSbtnDowload = new System.Windows.Forms.ToolStripButton();
+            this.tSbtnUpload = new System.Windows.Forms.ToolStripButton();
+            this.tSbtnTransfers = new System.Windows.Forms.ToolStripButton();
+            this.tSbtnUnlockVault = new System.Windows.Forms.ToolStripButton();
+            this.tSbtnLog = new System.Windows.Forms.ToolStripButton();
             this.imageList1 = new System.Windows.Forms.ImageList(this.components);
             this.tSSub = new System.Windows.Forms.ToolStrip();
-            this.toolStripButton1 = new System.Windows.Forms.ToolStripButton();
-            this.toolStripButton2 = new System.Windows.Forms.ToolStripButton();
-            this.toolStripButton3 = new System.Windows.Forms.ToolStripButton();
-            this.toolStripButton4 = new System.Windows.Forms.ToolStripButton();
+            this.tSbtnBrowser = new System.Windows.Forms.ToolStripButton();
+            this.tSbtnBookmarks = new System.Windows.Forms.ToolStripButton();
+            this.tSBtnHistory = new System.Windows.Forms.ToolStripButton();
             this.toolStripSeparator1 = new System.Windows.Forms.ToolStripSeparator();
-            this.toolStripButton5 = new System.Windows.Forms.ToolStripButton();
-            this.toolStripButton6 = new System.Windows.Forms.ToolStripButton();
+            this.tSbtnLeft = new System.Windows.Forms.ToolStripButton();
+            this.tSbtnRight = new System.Windows.Forms.ToolStripButton();
             this.toolStripTextBox1 = new System.Windows.Forms.ToolStripTextBox();
             this.toolStripTextBox2 = new System.Windows.Forms.ToolStripTextBox();
-            this.toolStripButton7 = new System.Windows.Forms.ToolStripButton();
+            this.tSbtnUp = new System.Windows.Forms.ToolStripButton();
             this.splitContainer1 = new System.Windows.Forms.SplitContainer();
             this.treeView1 = new System.Windows.Forms.TreeView();
             this.dataGridView1 = new System.Windows.Forms.DataGridView();
-            this.toolStripSeparator2 = new System.Windows.Forms.ToolStripSeparator();
-            this.toolStripComboBox1 = new System.Windows.Forms.ToolStripComboBox();
-            this.toolStripSplitButton1 = new System.Windows.Forms.ToolStripSplitButton();
-            this.toolStripSeparator3 = new System.Windows.Forms.ToolStripSeparator();
-            this.toolStripButton8 = new System.Windows.Forms.ToolStripButton();
-            this.toolStripButton9 = new System.Windows.Forms.ToolStripButton();
-            this.toolStripSeparator4 = new System.Windows.Forms.ToolStripSeparator();
-            this.toolStripButton10 = new System.Windows.Forms.ToolStripButton();
-            this.toolStripButton11 = new System.Windows.Forms.ToolStripButton();
-            this.toolStripButton12 = new System.Windows.Forms.ToolStripButton();
-            this.toolStripButton13 = new System.Windows.Forms.ToolStripButton();
-            this.toolStripSeparator5 = new System.Windows.Forms.ToolStripSeparator();
-            this.toolStripButton14 = new System.Windows.Forms.ToolStripButton();
-            this.toolStripButton15 = new System.Windows.Forms.ToolStripButton();
-            this.toolStripButton16 = new System.Windows.Forms.ToolStripButton();
-            this.toolStripButton17 = new System.Windows.Forms.ToolStripButton();
-            this.toolStripButton18 = new System.Windows.Forms.ToolStripButton();
-            this.toolStripSplitButton2 = new System.Windows.Forms.ToolStripSplitButton();
             this.menuStrip1.SuspendLayout();
             this.tSMain.SuspendLayout();
             this.tSSub.SuspendLayout();
@@ -386,37 +385,37 @@
             // cutToolStripMenuItem
             // 
             this.cutToolStripMenuItem.Name = "cutToolStripMenuItem";
-            this.cutToolStripMenuItem.Size = new System.Drawing.Size(135, 22);
+            this.cutToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.cutToolStripMenuItem.Text = "Cut";
             // 
             // copyToolStripMenuItem
             // 
             this.copyToolStripMenuItem.Name = "copyToolStripMenuItem";
-            this.copyToolStripMenuItem.Size = new System.Drawing.Size(135, 22);
+            this.copyToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.copyToolStripMenuItem.Text = "Copy";
             // 
             // copyURLToolStripMenuItem
             // 
             this.copyURLToolStripMenuItem.Name = "copyURLToolStripMenuItem";
-            this.copyURLToolStripMenuItem.Size = new System.Drawing.Size(135, 22);
+            this.copyURLToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.copyURLToolStripMenuItem.Text = "Copy URL";
             // 
             // deleteToolStripMenuItem1
             // 
             this.deleteToolStripMenuItem1.Name = "deleteToolStripMenuItem1";
-            this.deleteToolStripMenuItem1.Size = new System.Drawing.Size(135, 22);
+            this.deleteToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
             this.deleteToolStripMenuItem1.Text = "Paste";
             // 
             // selectAllToolStripMenuItem
             // 
             this.selectAllToolStripMenuItem.Name = "selectAllToolStripMenuItem";
-            this.selectAllToolStripMenuItem.Size = new System.Drawing.Size(135, 22);
+            this.selectAllToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.selectAllToolStripMenuItem.Text = "Select All";
             // 
             // preferencesToolStripMenuItem
             // 
             this.preferencesToolStripMenuItem.Name = "preferencesToolStripMenuItem";
-            this.preferencesToolStripMenuItem.Size = new System.Drawing.Size(135, 22);
+            this.preferencesToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.preferencesToolStripMenuItem.Text = "Preferences";
             // 
             // viewToolStripMenuItem
@@ -680,67 +679,67 @@
             // refreshToolStripMenuItem1
             // 
             this.refreshToolStripMenuItem1.Name = "refreshToolStripMenuItem1";
-            this.refreshToolStripMenuItem1.Size = new System.Drawing.Size(169, 22);
+            this.refreshToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
             this.refreshToolStripMenuItem1.Text = "Refresh";
             // 
             // goToToolStripMenuItem
             // 
             this.goToToolStripMenuItem.Name = "goToToolStripMenuItem";
-            this.goToToolStripMenuItem.Size = new System.Drawing.Size(169, 22);
+            this.goToToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.goToToolStripMenuItem.Text = "Go to Folder...";
             // 
             // backToolStripMenuItem
             // 
             this.backToolStripMenuItem.Name = "backToolStripMenuItem";
-            this.backToolStripMenuItem.Size = new System.Drawing.Size(169, 22);
+            this.backToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.backToolStripMenuItem.Text = "Back";
             // 
             // forwardToolStripMenuItem
             // 
             this.forwardToolStripMenuItem.Name = "forwardToolStripMenuItem";
-            this.forwardToolStripMenuItem.Size = new System.Drawing.Size(169, 22);
+            this.forwardToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.forwardToolStripMenuItem.Text = "Forward";
             // 
             // enclosingFolderToolStripMenuItem
             // 
             this.enclosingFolderToolStripMenuItem.Name = "enclosingFolderToolStripMenuItem";
-            this.enclosingFolderToolStripMenuItem.Size = new System.Drawing.Size(169, 22);
+            this.enclosingFolderToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.enclosingFolderToolStripMenuItem.Text = "Enclosing  Folder";
             // 
             // insideToolStripMenuItem
             // 
             this.insideToolStripMenuItem.Name = "insideToolStripMenuItem";
-            this.insideToolStripMenuItem.Size = new System.Drawing.Size(169, 22);
+            this.insideToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.insideToolStripMenuItem.Text = "Inside";
             // 
             // searchToolStripMenuItem
             // 
             this.searchToolStripMenuItem.Name = "searchToolStripMenuItem";
-            this.searchToolStripMenuItem.Size = new System.Drawing.Size(169, 22);
+            this.searchToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.searchToolStripMenuItem.Text = "Search...";
             // 
             // sendCommandToolStripMenuItem
             // 
             this.sendCommandToolStripMenuItem.Name = "sendCommandToolStripMenuItem";
-            this.sendCommandToolStripMenuItem.Size = new System.Drawing.Size(169, 22);
+            this.sendCommandToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.sendCommandToolStripMenuItem.Text = "Send Command...";
             // 
             // openInPuttyToolStripMenuItem1
             // 
             this.openInPuttyToolStripMenuItem1.Name = "openInPuttyToolStripMenuItem1";
-            this.openInPuttyToolStripMenuItem1.Size = new System.Drawing.Size(169, 22);
+            this.openInPuttyToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
             this.openInPuttyToolStripMenuItem1.Text = "Open in Putty";
             // 
             // stopToolStripMenuItem
             // 
             this.stopToolStripMenuItem.Name = "stopToolStripMenuItem";
-            this.stopToolStripMenuItem.Size = new System.Drawing.Size(169, 22);
+            this.stopToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.stopToolStripMenuItem.Text = "Stop";
             // 
             // disconnectToolStripMenuItem
             // 
             this.disconnectToolStripMenuItem.Name = "disconnectToolStripMenuItem";
-            this.disconnectToolStripMenuItem.Size = new System.Drawing.Size(169, 22);
+            this.disconnectToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.disconnectToolStripMenuItem.Text = "Disconnect";
             // 
             // bookMToolStripMenuItem
@@ -863,22 +862,22 @@
             this.tSbtnOpenConnection,
             this.toolStripSeparator2,
             this.toolStripComboBox1,
-            this.toolStripSplitButton1,
+            this.tSsplbtnAction,
             this.toolStripSeparator3,
-            this.toolStripButton8,
-            this.toolStripButton9,
+            this.tSbtnGetInfo,
+            this.tSbtnRefresh,
             this.toolStripSeparator4,
-            this.toolStripSplitButton2,
-            this.toolStripButton13,
-            this.toolStripButton12,
-            this.toolStripButton11,
-            this.toolStripButton10,
+            this.tSsplbtnEdil,
+            this.tSbtnOpenBrowser,
+            this.tSbtnOpenSomething,
+            this.tSbtnNewFolder,
+            this.tSbtnDelete,
             this.toolStripSeparator5,
-            this.toolStripButton18,
-            this.toolStripButton17,
-            this.toolStripButton16,
-            this.toolStripButton15,
-            this.toolStripButton14});
+            this.tSbtnDowload,
+            this.tSbtnUpload,
+            this.tSbtnTransfers,
+            this.tSbtnUnlockVault,
+            this.tSbtnLog});
             this.tSMain.Location = new System.Drawing.Point(0, 24);
             this.tSMain.Name = "tSMain";
             this.tSMain.Size = new System.Drawing.Size(1154, 59);
@@ -895,6 +894,163 @@
             this.tSbtnOpenConnection.Text = "Open Connection";
             this.tSbtnOpenConnection.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
             // 
+            // toolStripSeparator2
+            // 
+            this.toolStripSeparator2.Name = "toolStripSeparator2";
+            this.toolStripSeparator2.Size = new System.Drawing.Size(6, 59);
+            // 
+            // toolStripComboBox1
+            // 
+            this.toolStripComboBox1.AutoCompleteCustomSource.AddRange(new string[] {
+            "Quick connect"});
+            this.toolStripComboBox1.Name = "toolStripComboBox1";
+            this.toolStripComboBox1.Size = new System.Drawing.Size(121, 59);
+            // 
+            // tSsplbtnAction
+            // 
+            this.tSsplbtnAction.Image = ((System.Drawing.Image)(resources.GetObject("tSsplbtnAction.Image")));
+            this.tSsplbtnAction.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.tSsplbtnAction.Name = "tSsplbtnAction";
+            this.tSsplbtnAction.Size = new System.Drawing.Size(58, 56);
+            this.tSsplbtnAction.Text = "Action";
+            this.tSsplbtnAction.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
+            this.tSsplbtnAction.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            // 
+            // toolStripSeparator3
+            // 
+            this.toolStripSeparator3.Name = "toolStripSeparator3";
+            this.toolStripSeparator3.Size = new System.Drawing.Size(6, 59);
+            // 
+            // tSbtnGetInfo
+            // 
+            this.tSbtnGetInfo.Image = ((System.Drawing.Image)(resources.GetObject("tSbtnGetInfo.Image")));
+            this.tSbtnGetInfo.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
+            this.tSbtnGetInfo.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.tSbtnGetInfo.Name = "tSbtnGetInfo";
+            this.tSbtnGetInfo.Size = new System.Drawing.Size(53, 56);
+            this.tSbtnGetInfo.Text = "Get Info";
+            this.tSbtnGetInfo.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            // 
+            // tSbtnRefresh
+            // 
+            this.tSbtnRefresh.Image = ((System.Drawing.Image)(resources.GetObject("tSbtnRefresh.Image")));
+            this.tSbtnRefresh.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
+            this.tSbtnRefresh.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.tSbtnRefresh.Name = "tSbtnRefresh";
+            this.tSbtnRefresh.Size = new System.Drawing.Size(50, 56);
+            this.tSbtnRefresh.Text = "Refresh";
+            this.tSbtnRefresh.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            // 
+            // toolStripSeparator4
+            // 
+            this.toolStripSeparator4.Name = "toolStripSeparator4";
+            this.toolStripSeparator4.Size = new System.Drawing.Size(6, 59);
+            // 
+            // tSsplbtnEdil
+            // 
+            this.tSsplbtnEdil.Image = ((System.Drawing.Image)(resources.GetObject("tSsplbtnEdil.Image")));
+            this.tSsplbtnEdil.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.tSsplbtnEdil.Name = "tSsplbtnEdil";
+            this.tSsplbtnEdil.Size = new System.Drawing.Size(48, 56);
+            this.tSsplbtnEdil.Text = "Edit";
+            this.tSsplbtnEdil.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
+            this.tSsplbtnEdil.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            // 
+            // tSbtnOpenBrowser
+            // 
+            this.tSbtnOpenBrowser.Image = ((System.Drawing.Image)(resources.GetObject("tSbtnOpenBrowser.Image")));
+            this.tSbtnOpenBrowser.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
+            this.tSbtnOpenBrowser.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.tSbtnOpenBrowser.Name = "tSbtnOpenBrowser";
+            this.tSbtnOpenBrowser.Size = new System.Drawing.Size(40, 56);
+            this.tSbtnOpenBrowser.Text = "Open";
+            this.tSbtnOpenBrowser.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            // 
+            // tSbtnOpenSomething
+            // 
+            this.tSbtnOpenSomething.Image = ((System.Drawing.Image)(resources.GetObject("tSbtnOpenSomething.Image")));
+            this.tSbtnOpenSomething.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
+            this.tSbtnOpenSomething.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.tSbtnOpenSomething.Name = "tSbtnOpenSomething";
+            this.tSbtnOpenSomething.Size = new System.Drawing.Size(40, 56);
+            this.tSbtnOpenSomething.Text = "Open";
+            this.tSbtnOpenSomething.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            // 
+            // tSbtnNewFolder
+            // 
+            this.tSbtnNewFolder.Image = ((System.Drawing.Image)(resources.GetObject("tSbtnNewFolder.Image")));
+            this.tSbtnNewFolder.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
+            this.tSbtnNewFolder.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.tSbtnNewFolder.Name = "tSbtnNewFolder";
+            this.tSbtnNewFolder.Size = new System.Drawing.Size(71, 56);
+            this.tSbtnNewFolder.Text = "New Folder";
+            this.tSbtnNewFolder.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            // 
+            // tSbtnDelete
+            // 
+            this.tSbtnDelete.Image = ((System.Drawing.Image)(resources.GetObject("tSbtnDelete.Image")));
+            this.tSbtnDelete.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
+            this.tSbtnDelete.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.tSbtnDelete.Name = "tSbtnDelete";
+            this.tSbtnDelete.Size = new System.Drawing.Size(44, 56);
+            this.tSbtnDelete.Text = "Delete";
+            this.tSbtnDelete.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            // 
+            // toolStripSeparator5
+            // 
+            this.toolStripSeparator5.Name = "toolStripSeparator5";
+            this.toolStripSeparator5.Size = new System.Drawing.Size(6, 59);
+            // 
+            // tSbtnDowload
+            // 
+            this.tSbtnDowload.Image = ((System.Drawing.Image)(resources.GetObject("tSbtnDowload.Image")));
+            this.tSbtnDowload.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
+            this.tSbtnDowload.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.tSbtnDowload.Name = "tSbtnDowload";
+            this.tSbtnDowload.Size = new System.Drawing.Size(65, 56);
+            this.tSbtnDowload.Text = "Download";
+            this.tSbtnDowload.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            // 
+            // tSbtnUpload
+            // 
+            this.tSbtnUpload.Image = ((System.Drawing.Image)(resources.GetObject("tSbtnUpload.Image")));
+            this.tSbtnUpload.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
+            this.tSbtnUpload.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.tSbtnUpload.Name = "tSbtnUpload";
+            this.tSbtnUpload.Size = new System.Drawing.Size(49, 56);
+            this.tSbtnUpload.Text = "Upload";
+            this.tSbtnUpload.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            // 
+            // tSbtnTransfers
+            // 
+            this.tSbtnTransfers.Image = ((System.Drawing.Image)(resources.GetObject("tSbtnTransfers.Image")));
+            this.tSbtnTransfers.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
+            this.tSbtnTransfers.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.tSbtnTransfers.Name = "tSbtnTransfers";
+            this.tSbtnTransfers.Size = new System.Drawing.Size(57, 56);
+            this.tSbtnTransfers.Text = "Transfers";
+            this.tSbtnTransfers.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            // 
+            // tSbtnUnlockVault
+            // 
+            this.tSbtnUnlockVault.Image = ((System.Drawing.Image)(resources.GetObject("tSbtnUnlockVault.Image")));
+            this.tSbtnUnlockVault.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
+            this.tSbtnUnlockVault.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.tSbtnUnlockVault.Name = "tSbtnUnlockVault";
+            this.tSbtnUnlockVault.Size = new System.Drawing.Size(77, 56);
+            this.tSbtnUnlockVault.Text = "Unlock Vault";
+            this.tSbtnUnlockVault.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            // 
+            // tSbtnLog
+            // 
+            this.tSbtnLog.Image = ((System.Drawing.Image)(resources.GetObject("tSbtnLog.Image")));
+            this.tSbtnLog.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
+            this.tSbtnLog.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.tSbtnLog.Name = "tSbtnLog";
+            this.tSbtnLog.Size = new System.Drawing.Size(36, 56);
+            this.tSbtnLog.Text = "Log";
+            this.tSbtnLog.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            // 
             // imageList1
             // 
             this.imageList1.ImageStream = ((System.Windows.Forms.ImageListStreamer)(resources.GetObject("imageList1.ImageStream")));
@@ -904,16 +1060,15 @@
             // tSSub
             // 
             this.tSSub.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.toolStripButton1,
-            this.toolStripButton2,
-            this.toolStripButton3,
-            this.toolStripButton4,
+            this.tSbtnBrowser,
+            this.tSbtnBookmarks,
+            this.tSBtnHistory,
             this.toolStripSeparator1,
-            this.toolStripButton5,
-            this.toolStripButton6,
+            this.tSbtnLeft,
+            this.tSbtnRight,
             this.toolStripTextBox1,
             this.toolStripTextBox2,
-            this.toolStripButton7});
+            this.tSbtnUp});
             this.tSSub.Location = new System.Drawing.Point(0, 83);
             this.tSSub.Name = "tSSub";
             this.tSSub.Size = new System.Drawing.Size(1154, 25);
@@ -921,64 +1076,55 @@
             this.tSSub.TabIndex = 2;
             this.tSSub.Text = "toolStrip3";
             // 
-            // toolStripButton1
+            // tSbtnBrowser
             // 
-            this.toolStripButton1.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.toolStripButton1.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButton1.Image")));
-            this.toolStripButton1.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.toolStripButton1.Name = "toolStripButton1";
-            this.toolStripButton1.Size = new System.Drawing.Size(23, 22);
-            this.toolStripButton1.Text = "toolStripButton1";
+            this.tSbtnBrowser.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            this.tSbtnBrowser.Image = ((System.Drawing.Image)(resources.GetObject("tSbtnBrowser.Image")));
+            this.tSbtnBrowser.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.tSbtnBrowser.Name = "tSbtnBrowser";
+            this.tSbtnBrowser.Size = new System.Drawing.Size(23, 22);
+            this.tSbtnBrowser.Text = "Browser";
             // 
-            // toolStripButton2
+            // tSbtnBookmarks
             // 
-            this.toolStripButton2.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.toolStripButton2.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButton2.Image")));
-            this.toolStripButton2.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.toolStripButton2.Name = "toolStripButton2";
-            this.toolStripButton2.Size = new System.Drawing.Size(23, 22);
-            this.toolStripButton2.Text = "toolStripButton2";
+            this.tSbtnBookmarks.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            this.tSbtnBookmarks.Image = ((System.Drawing.Image)(resources.GetObject("tSbtnBookmarks.Image")));
+            this.tSbtnBookmarks.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.tSbtnBookmarks.Name = "tSbtnBookmarks";
+            this.tSbtnBookmarks.Size = new System.Drawing.Size(23, 22);
+            this.tSbtnBookmarks.Text = "Bookmarks";
             // 
-            // toolStripButton3
+            // tSBtnHistory
             // 
-            this.toolStripButton3.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.toolStripButton3.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButton3.Image")));
-            this.toolStripButton3.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.toolStripButton3.Name = "toolStripButton3";
-            this.toolStripButton3.Size = new System.Drawing.Size(23, 22);
-            this.toolStripButton3.Text = "toolStripButton3";
-            // 
-            // toolStripButton4
-            // 
-            this.toolStripButton4.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.toolStripButton4.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButton4.Image")));
-            this.toolStripButton4.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.toolStripButton4.Name = "toolStripButton4";
-            this.toolStripButton4.Size = new System.Drawing.Size(23, 22);
-            this.toolStripButton4.Text = "toolStripButton4";
+            this.tSBtnHistory.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            this.tSBtnHistory.Image = ((System.Drawing.Image)(resources.GetObject("tSBtnHistory.Image")));
+            this.tSBtnHistory.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.tSBtnHistory.Name = "tSBtnHistory";
+            this.tSBtnHistory.Size = new System.Drawing.Size(23, 22);
+            this.tSBtnHistory.Text = "History";
             // 
             // toolStripSeparator1
             // 
             this.toolStripSeparator1.Name = "toolStripSeparator1";
             this.toolStripSeparator1.Size = new System.Drawing.Size(6, 25);
             // 
-            // toolStripButton5
+            // tSbtnLeft
             // 
-            this.toolStripButton5.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.toolStripButton5.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButton5.Image")));
-            this.toolStripButton5.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.toolStripButton5.Name = "toolStripButton5";
-            this.toolStripButton5.Size = new System.Drawing.Size(23, 22);
-            this.toolStripButton5.Text = "toolStripButton5";
+            this.tSbtnLeft.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            this.tSbtnLeft.Image = ((System.Drawing.Image)(resources.GetObject("tSbtnLeft.Image")));
+            this.tSbtnLeft.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.tSbtnLeft.Name = "tSbtnLeft";
+            this.tSbtnLeft.Size = new System.Drawing.Size(23, 22);
+            this.tSbtnLeft.Text = "toolStripButton5";
             // 
-            // toolStripButton6
+            // tSbtnRight
             // 
-            this.toolStripButton6.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.toolStripButton6.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButton6.Image")));
-            this.toolStripButton6.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.toolStripButton6.Name = "toolStripButton6";
-            this.toolStripButton6.Size = new System.Drawing.Size(23, 22);
-            this.toolStripButton6.Text = "toolStripButton6";
+            this.tSbtnRight.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            this.tSbtnRight.Image = ((System.Drawing.Image)(resources.GetObject("tSbtnRight.Image")));
+            this.tSbtnRight.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.tSbtnRight.Name = "tSbtnRight";
+            this.tSbtnRight.Size = new System.Drawing.Size(23, 22);
+            this.tSbtnRight.Text = "toolStripButton6";
             // 
             // toolStripTextBox1
             // 
@@ -994,15 +1140,15 @@
             this.toolStripTextBox2.Name = "toolStripTextBox2";
             this.toolStripTextBox2.Size = new System.Drawing.Size(100, 25);
             // 
-            // toolStripButton7
+            // tSbtnUp
             // 
-            this.toolStripButton7.Alignment = System.Windows.Forms.ToolStripItemAlignment.Right;
-            this.toolStripButton7.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.toolStripButton7.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButton7.Image")));
-            this.toolStripButton7.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.toolStripButton7.Name = "toolStripButton7";
-            this.toolStripButton7.Size = new System.Drawing.Size(23, 22);
-            this.toolStripButton7.Text = "toolStripButton7";
+            this.tSbtnUp.Alignment = System.Windows.Forms.ToolStripItemAlignment.Right;
+            this.tSbtnUp.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            this.tSbtnUp.Image = ((System.Drawing.Image)(resources.GetObject("tSbtnUp.Image")));
+            this.tSbtnUp.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.tSbtnUp.Name = "tSbtnUp";
+            this.tSbtnUp.Size = new System.Drawing.Size(23, 22);
+            this.tSbtnUp.Text = "toolStripButton7";
             // 
             // splitContainer1
             // 
@@ -1040,161 +1186,6 @@
             this.dataGridView1.ReadOnly = true;
             this.dataGridView1.Size = new System.Drawing.Size(887, 434);
             this.dataGridView1.TabIndex = 0;
-            // 
-            // toolStripSeparator2
-            // 
-            this.toolStripSeparator2.Name = "toolStripSeparator2";
-            this.toolStripSeparator2.Size = new System.Drawing.Size(6, 59);
-            // 
-            // toolStripComboBox1
-            // 
-            this.toolStripComboBox1.Name = "toolStripComboBox1";
-            this.toolStripComboBox1.Size = new System.Drawing.Size(121, 59);
-            // 
-            // toolStripSplitButton1
-            // 
-            this.toolStripSplitButton1.Image = ((System.Drawing.Image)(resources.GetObject("toolStripSplitButton1.Image")));
-            this.toolStripSplitButton1.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.toolStripSplitButton1.Name = "toolStripSplitButton1";
-            this.toolStripSplitButton1.Size = new System.Drawing.Size(58, 56);
-            this.toolStripSplitButton1.Text = "Action";
-            this.toolStripSplitButton1.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
-            this.toolStripSplitButton1.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            // 
-            // toolStripSeparator3
-            // 
-            this.toolStripSeparator3.Name = "toolStripSeparator3";
-            this.toolStripSeparator3.Size = new System.Drawing.Size(6, 59);
-            // 
-            // toolStripButton8
-            // 
-            this.toolStripButton8.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButton8.Image")));
-            this.toolStripButton8.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.toolStripButton8.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.toolStripButton8.Name = "toolStripButton8";
-            this.toolStripButton8.Size = new System.Drawing.Size(53, 56);
-            this.toolStripButton8.Text = "Get Info";
-            this.toolStripButton8.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            // 
-            // toolStripButton9
-            // 
-            this.toolStripButton9.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButton9.Image")));
-            this.toolStripButton9.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.toolStripButton9.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.toolStripButton9.Name = "toolStripButton9";
-            this.toolStripButton9.Size = new System.Drawing.Size(50, 56);
-            this.toolStripButton9.Text = "Refresh";
-            this.toolStripButton9.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            // 
-            // toolStripSeparator4
-            // 
-            this.toolStripSeparator4.Name = "toolStripSeparator4";
-            this.toolStripSeparator4.Size = new System.Drawing.Size(6, 59);
-            // 
-            // toolStripButton10
-            // 
-            this.toolStripButton10.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButton10.Image")));
-            this.toolStripButton10.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.toolStripButton10.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.toolStripButton10.Name = "toolStripButton10";
-            this.toolStripButton10.Size = new System.Drawing.Size(44, 56);
-            this.toolStripButton10.Text = "Delete";
-            this.toolStripButton10.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            // 
-            // toolStripButton11
-            // 
-            this.toolStripButton11.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButton11.Image")));
-            this.toolStripButton11.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.toolStripButton11.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.toolStripButton11.Name = "toolStripButton11";
-            this.toolStripButton11.Size = new System.Drawing.Size(71, 56);
-            this.toolStripButton11.Text = "New Folder";
-            this.toolStripButton11.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            // 
-            // toolStripButton12
-            // 
-            this.toolStripButton12.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButton12.Image")));
-            this.toolStripButton12.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.toolStripButton12.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.toolStripButton12.Name = "toolStripButton12";
-            this.toolStripButton12.Size = new System.Drawing.Size(40, 56);
-            this.toolStripButton12.Text = "Open";
-            this.toolStripButton12.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            // 
-            // toolStripButton13
-            // 
-            this.toolStripButton13.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButton13.Image")));
-            this.toolStripButton13.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.toolStripButton13.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.toolStripButton13.Name = "toolStripButton13";
-            this.toolStripButton13.Size = new System.Drawing.Size(40, 56);
-            this.toolStripButton13.Text = "Open";
-            this.toolStripButton13.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            // 
-            // toolStripSeparator5
-            // 
-            this.toolStripSeparator5.Name = "toolStripSeparator5";
-            this.toolStripSeparator5.Size = new System.Drawing.Size(6, 59);
-            // 
-            // toolStripButton14
-            // 
-            this.toolStripButton14.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButton14.Image")));
-            this.toolStripButton14.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.toolStripButton14.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.toolStripButton14.Name = "toolStripButton14";
-            this.toolStripButton14.Size = new System.Drawing.Size(36, 56);
-            this.toolStripButton14.Text = "Log";
-            this.toolStripButton14.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            // 
-            // toolStripButton15
-            // 
-            this.toolStripButton15.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButton15.Image")));
-            this.toolStripButton15.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.toolStripButton15.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.toolStripButton15.Name = "toolStripButton15";
-            this.toolStripButton15.Size = new System.Drawing.Size(77, 56);
-            this.toolStripButton15.Text = "Unlock Vault";
-            this.toolStripButton15.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            // 
-            // toolStripButton16
-            // 
-            this.toolStripButton16.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButton16.Image")));
-            this.toolStripButton16.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.toolStripButton16.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.toolStripButton16.Name = "toolStripButton16";
-            this.toolStripButton16.Size = new System.Drawing.Size(57, 56);
-            this.toolStripButton16.Text = "Transfers";
-            this.toolStripButton16.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            // 
-            // toolStripButton17
-            // 
-            this.toolStripButton17.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButton17.Image")));
-            this.toolStripButton17.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.toolStripButton17.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.toolStripButton17.Name = "toolStripButton17";
-            this.toolStripButton17.Size = new System.Drawing.Size(49, 56);
-            this.toolStripButton17.Text = "Upload";
-            this.toolStripButton17.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            // 
-            // toolStripButton18
-            // 
-            this.toolStripButton18.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButton18.Image")));
-            this.toolStripButton18.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.toolStripButton18.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.toolStripButton18.Name = "toolStripButton18";
-            this.toolStripButton18.Size = new System.Drawing.Size(65, 56);
-            this.toolStripButton18.Text = "Download";
-            this.toolStripButton18.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            // 
-            // toolStripSplitButton2
-            // 
-            this.toolStripSplitButton2.Image = ((System.Drawing.Image)(resources.GetObject("toolStripSplitButton2.Image")));
-            this.toolStripSplitButton2.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.toolStripSplitButton2.Name = "toolStripSplitButton2";
-            this.toolStripSplitButton2.Size = new System.Drawing.Size(48, 56);
-            this.toolStripSplitButton2.Text = "Edit";
-            this.toolStripSplitButton2.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
-            this.toolStripSplitButton2.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
             // 
             // FormMain
             // 
@@ -1330,37 +1321,36 @@
         private System.Windows.Forms.ToolStripButton tSbtnOpenConnection;
         private System.Windows.Forms.ImageList imageList1;
         private System.Windows.Forms.ToolStrip tSSub;
-        private System.Windows.Forms.ToolStripButton toolStripButton1;
-        private System.Windows.Forms.ToolStripButton toolStripButton2;
-        private System.Windows.Forms.ToolStripButton toolStripButton3;
-        private System.Windows.Forms.ToolStripButton toolStripButton4;
+        private System.Windows.Forms.ToolStripButton tSbtnBrowser;
+        private System.Windows.Forms.ToolStripButton tSbtnBookmarks;
+        private System.Windows.Forms.ToolStripButton tSBtnHistory;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator1;
-        private System.Windows.Forms.ToolStripButton toolStripButton5;
-        private System.Windows.Forms.ToolStripButton toolStripButton6;
+        private System.Windows.Forms.ToolStripButton tSbtnLeft;
+        private System.Windows.Forms.ToolStripButton tSbtnRight;
         private System.Windows.Forms.ToolStripTextBox toolStripTextBox1;
         private System.Windows.Forms.ToolStripTextBox toolStripTextBox2;
-        private System.Windows.Forms.ToolStripButton toolStripButton7;
+        private System.Windows.Forms.ToolStripButton tSbtnUp;
         private System.Windows.Forms.SplitContainer splitContainer1;
         private System.Windows.Forms.TreeView treeView1;
         private System.Windows.Forms.DataGridView dataGridView1;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator2;
         private System.Windows.Forms.ToolStripComboBox toolStripComboBox1;
-        private System.Windows.Forms.ToolStripSplitButton toolStripSplitButton1;
+        private System.Windows.Forms.ToolStripSplitButton tSsplbtnAction;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator3;
-        private System.Windows.Forms.ToolStripButton toolStripButton8;
-        private System.Windows.Forms.ToolStripButton toolStripButton9;
+        private System.Windows.Forms.ToolStripButton tSbtnGetInfo;
+        private System.Windows.Forms.ToolStripButton tSbtnRefresh;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator4;
-        private System.Windows.Forms.ToolStripButton toolStripButton13;
-        private System.Windows.Forms.ToolStripButton toolStripButton12;
-        private System.Windows.Forms.ToolStripButton toolStripButton11;
-        private System.Windows.Forms.ToolStripButton toolStripButton10;
+        private System.Windows.Forms.ToolStripButton tSbtnOpenBrowser;
+        private System.Windows.Forms.ToolStripButton tSbtnOpenSomething;
+        private System.Windows.Forms.ToolStripButton tSbtnNewFolder;
+        private System.Windows.Forms.ToolStripButton tSbtnDelete;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator5;
-        private System.Windows.Forms.ToolStripButton toolStripButton18;
-        private System.Windows.Forms.ToolStripButton toolStripButton17;
-        private System.Windows.Forms.ToolStripButton toolStripButton16;
-        private System.Windows.Forms.ToolStripButton toolStripButton15;
-        private System.Windows.Forms.ToolStripButton toolStripButton14;
-        private System.Windows.Forms.ToolStripSplitButton toolStripSplitButton2;
+        private System.Windows.Forms.ToolStripButton tSbtnDowload;
+        private System.Windows.Forms.ToolStripButton tSbtnUpload;
+        private System.Windows.Forms.ToolStripButton tSbtnTransfers;
+        private System.Windows.Forms.ToolStripButton tSbtnUnlockVault;
+        private System.Windows.Forms.ToolStripButton tSbtnLog;
+        private System.Windows.Forms.ToolStripSplitButton tSsplbtnEdil;
     }
 }
 
