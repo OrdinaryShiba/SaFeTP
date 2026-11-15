@@ -84,6 +84,7 @@
       <HintPath>packages\System.Memory.4.6.3\lib\net462\System.Memory.dll</HintPath>
     </Reference>
     <Reference Include="System.Numerics" />
+    <Reference Include="System.Security" />
     <Reference Include="System.Numerics.Vectors, Version=4.1.6.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
       <HintPath>packages\System.Numerics.Vectors.4.6.1\lib\net462\System.Numerics.Vectors.dll</HintPath>
     </Reference>
@@ -111,6 +112,102 @@
     <Compile Include="FormMain.Designer.cs">
       <DependentUpon>FormMain.cs</DependentUpon>
     </Compile>
+    <Compile Include="Commands\CommandBinder.cs" />
+    <Compile Include="Commands\UiCommand.cs" />
+    <Compile Include="Core\ErrorMessages.cs" />
+    <Compile Include="Core\IRemoteFileService.cs" />
+    <Compile Include="Core\Interfaces.cs" />
+    <Compile Include="Core\RemotePath.cs" />
+    <Compile Include="Core\SizeFormatter.cs" />
+    <Compile Include="FormMain.Actions.cs">
+      <DependentUpon>FormMain.cs</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMain.ContextMenus.cs">
+      <DependentUpon>FormMain.cs</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMain.Toolbar.cs">
+      <DependentUpon>FormMain.cs</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMain.Sync.cs">
+      <DependentUpon>FormMain.cs</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMain.Commands.cs">
+      <DependentUpon>FormMain.cs</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMain.View.cs">
+      <DependentUpon>FormMain.cs</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FormActivityLog.Designer.cs">
+      <DependentUpon>FormActivityLog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FormActivityLog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FormConnection.Designer.cs">
+      <DependentUpon>FormConnection.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FormConnection.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FormFileInfo.Designer.cs">
+      <DependentUpon>FormFileInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FormFileInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FormInputText.Designer.cs">
+      <DependentUpon>FormInputText.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FormInputText.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FormPreferences.Designer.cs">
+      <DependentUpon>FormPreferences.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FormPreferences.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FormTextViewer.Designer.cs">
+      <DependentUpon>FormTextViewer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FormTextViewer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FormTransfers.Designer.cs">
+      <DependentUpon>FormTransfers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FormTransfers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\HostKeyPrompt.cs" />
+    <Compile Include="Models\AppSettings.cs" />
+    <Compile Include="Models\ConnectionProfile.cs" />
+    <Compile Include="Models\Protocol.cs" />
+    <Compile Include="Models\RemoteItem.cs" />
+    <Compile Include="Models\TransferItem.cs" />
+    <Compile Include="Services\ActivityLog.cs" />
+    <Compile Include="Services\AppServices.cs" />
+    <Compile Include="Services\BrowserController.cs" />
+    <Compile Include="Services\CallbackStream.cs" />
+    <Compile Include="Services\FtpFileService.cs" />
+    <Compile Include="Services\NavigationHistory.cs" />
+    <Compile Include="Services\RemoteClipboard.cs" />
+    <Compile Include="Services\RemoteEditor.cs" />
+    <Compile Include="Services\RemoteFileServiceBase.cs" />
+    <Compile Include="Services\RemoteFileServiceFactory.cs" />
+    <Compile Include="Services\SftpFileService.cs" />
+    <Compile Include="Services\Storage\KnownHostsStore.cs" />
+    <Compile Include="Services\Storage\ProfileRepository.cs" />
+    <Compile Include="Services\Storage\SecretProtector.cs" />
+    <Compile Include="Services\Storage\SettingsStore.cs" />
+    <Compile Include="Services\Storage\XmlFileStore.cs" />
+    <Compile Include="Services\TransferManager.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <EmbeddedResource Include="FormMain.resx">
