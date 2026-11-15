@@ -36,24 +36,17 @@
             this.openConnectionToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.newDowloadToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.newFolderToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.newEncryptedVaultToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.newFileToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.newSymbolicLinkToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.renameToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.duplicateToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.openURLToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.shareToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.fileWithToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.infoToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.dowloadToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.dowloadAsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.downloadToToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.uploadToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.synchronizeToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.deleteToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.reverseToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.restoreToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.unlockVaultToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.createArchiveToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.expandArchiveToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.exitToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -81,7 +74,6 @@
             this.uploadToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.transfersToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.logToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.cryptomatorToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.columnToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.filenameToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.sizeToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -131,6 +123,25 @@
             this.toolStripSeparator2 = new System.Windows.Forms.ToolStripSeparator();
             this.toolStripComboBox1 = new System.Windows.Forms.ToolStripComboBox();
             this.tSsplbtnAction = new System.Windows.Forms.ToolStripSplitButton();
+            this.refreshToolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();
+            this.newFolderToolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();
+            this.newFileToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.newSymbolicLinkToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.renameToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.duplicateToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.copyURLToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.openURLToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.editWithToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.infoToolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();
+            this.dowloadToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.dowloaToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.downloadToToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.uploadToolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();
+            this.deleteToolStripMenuItem3 = new System.Windows.Forms.ToolStripMenuItem();
+            this.createArchiveToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.expandArchiveToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.newBrowserToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.newBookmarkToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripSeparator3 = new System.Windows.Forms.ToolStripSeparator();
             this.tSbtnGetInfo = new System.Windows.Forms.ToolStripButton();
             this.tSbtnRefresh = new System.Windows.Forms.ToolStripButton();
@@ -144,8 +155,8 @@
             this.tSbtnDowload = new System.Windows.Forms.ToolStripButton();
             this.tSbtnUpload = new System.Windows.Forms.ToolStripButton();
             this.tSbtnTransfers = new System.Windows.Forms.ToolStripButton();
-            this.tSbtnUnlockVault = new System.Windows.Forms.ToolStripButton();
             this.tSbtnLog = new System.Windows.Forms.ToolStripButton();
+            this.tSbtnDisconnect = new System.Windows.Forms.ToolStripButton();
             this.imageList1 = new System.Windows.Forms.ImageList(this.components);
             this.tSSub = new System.Windows.Forms.ToolStrip();
             this.tSbtnBrowser = new System.Windows.Forms.ToolStripButton();
@@ -160,33 +171,7 @@
             this.splitContainer1 = new System.Windows.Forms.SplitContainer();
             this.treeView1 = new System.Windows.Forms.TreeView();
             this.dataGridView1 = new System.Windows.Forms.DataGridView();
-            this.tSbtnDisconnect = new System.Windows.Forms.ToolStripButton();
-            this.refreshToolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();
-            this.newFolderToolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();
-            this.newEncryptedVaultToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
-            this.newFileToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
-            this.newSymbolicLinkToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
-            this.renameToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
-            this.duplicateToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
-            this.copyURLToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
-            this.openURLToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
-            this.shareToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
-            this.requestFilesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.editWithToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.infoToolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();
-            this.dowloadToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
-            this.dowloaToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.downloadToToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
-            this.uploadToolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();
-            this.sychronizeToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.deleteToolStripMenuItem3 = new System.Windows.Forms.ToolStripMenuItem();
-            this.revertToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.restoreToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
-            this.unlockVaultToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
-            this.createArchiveToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
-            this.expandArchiveToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
-            this.newBrowserToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
-            this.newBookmarkToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.newSymbolicLinkToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip1.SuspendLayout();
             this.tSMain.SuspendLayout();
             this.tSSub.SuspendLayout();
@@ -220,24 +205,18 @@
             this.openConnectionToolStripMenuItem,
             this.newDowloadToolStripMenuItem,
             this.newFolderToolStripMenuItem,
-            this.newEncryptedVaultToolStripMenuItem,
             this.newFileToolStripMenuItem,
             this.newSymbolicLinkToolStripMenuItem,
             this.renameToolStripMenuItem,
             this.duplicateToolStripMenuItem,
             this.openURLToolStripMenuItem,
-            this.shareToolStripMenuItem,
             this.fileWithToolStripMenuItem,
             this.infoToolStripMenuItem,
             this.dowloadToolStripMenuItem,
             this.dowloadAsToolStripMenuItem,
             this.downloadToToolStripMenuItem,
             this.uploadToolStripMenuItem,
-            this.synchronizeToolStripMenuItem,
             this.deleteToolStripMenuItem,
-            this.reverseToolStripMenuItem,
-            this.restoreToolStripMenuItem,
-            this.unlockVaultToolStripMenuItem,
             this.createArchiveToolStripMenuItem,
             this.expandArchiveToolStripMenuItem,
             this.exitToolStripMenuItem});
@@ -248,151 +227,109 @@
             // newBrowserToolStripMenuItem
             // 
             this.newBrowserToolStripMenuItem.Name = "newBrowserToolStripMenuItem";
-            this.newBrowserToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
+            this.newBrowserToolStripMenuItem.Size = new System.Drawing.Size(184, 22);
             this.newBrowserToolStripMenuItem.Text = "New Browser";
             // 
             // openConnectionToolStripMenuItem
             // 
             this.openConnectionToolStripMenuItem.Name = "openConnectionToolStripMenuItem";
-            this.openConnectionToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
+            this.openConnectionToolStripMenuItem.Size = new System.Drawing.Size(184, 22);
             this.openConnectionToolStripMenuItem.Text = "Open Connection";
             // 
             // newDowloadToolStripMenuItem
             // 
             this.newDowloadToolStripMenuItem.Name = "newDowloadToolStripMenuItem";
-            this.newDowloadToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
+            this.newDowloadToolStripMenuItem.Size = new System.Drawing.Size(184, 22);
             this.newDowloadToolStripMenuItem.Text = "New Dowload";
             // 
             // newFolderToolStripMenuItem
             // 
             this.newFolderToolStripMenuItem.Name = "newFolderToolStripMenuItem";
-            this.newFolderToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
+            this.newFolderToolStripMenuItem.Size = new System.Drawing.Size(184, 22);
             this.newFolderToolStripMenuItem.Text = "New Folder";
-            // 
-            // newEncryptedVaultToolStripMenuItem
-            // 
-            this.newEncryptedVaultToolStripMenuItem.Name = "newEncryptedVaultToolStripMenuItem";
-            this.newEncryptedVaultToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
-            this.newEncryptedVaultToolStripMenuItem.Text = "New Encrypted Vault...";
             // 
             // newFileToolStripMenuItem
             // 
             this.newFileToolStripMenuItem.Name = "newFileToolStripMenuItem";
-            this.newFileToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
+            this.newFileToolStripMenuItem.Size = new System.Drawing.Size(184, 22);
             this.newFileToolStripMenuItem.Text = "New File..";
-            // 
-            // newSymbolicLinkToolStripMenuItem
-            // 
-            this.newSymbolicLinkToolStripMenuItem.Name = "newSymbolicLinkToolStripMenuItem";
-            this.newSymbolicLinkToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
-            this.newSymbolicLinkToolStripMenuItem.Text = "New Symbolic Link...";
             // 
             // renameToolStripMenuItem
             // 
             this.renameToolStripMenuItem.Name = "renameToolStripMenuItem";
-            this.renameToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
+            this.renameToolStripMenuItem.Size = new System.Drawing.Size(184, 22);
             this.renameToolStripMenuItem.Text = "Rename";
             // 
             // duplicateToolStripMenuItem
             // 
             this.duplicateToolStripMenuItem.Name = "duplicateToolStripMenuItem";
-            this.duplicateToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
+            this.duplicateToolStripMenuItem.Size = new System.Drawing.Size(184, 22);
             this.duplicateToolStripMenuItem.Text = "Duplicate..";
             // 
             // openURLToolStripMenuItem
             // 
             this.openURLToolStripMenuItem.Name = "openURLToolStripMenuItem";
-            this.openURLToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
+            this.openURLToolStripMenuItem.Size = new System.Drawing.Size(184, 22);
             this.openURLToolStripMenuItem.Text = "Open URL";
-            // 
-            // shareToolStripMenuItem
-            // 
-            this.shareToolStripMenuItem.Name = "shareToolStripMenuItem";
-            this.shareToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
-            this.shareToolStripMenuItem.Text = "Share...";
             // 
             // fileWithToolStripMenuItem
             // 
             this.fileWithToolStripMenuItem.Name = "fileWithToolStripMenuItem";
-            this.fileWithToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
+            this.fileWithToolStripMenuItem.Size = new System.Drawing.Size(184, 22);
             this.fileWithToolStripMenuItem.Text = "File With";
             // 
             // infoToolStripMenuItem
             // 
             this.infoToolStripMenuItem.Name = "infoToolStripMenuItem";
-            this.infoToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
+            this.infoToolStripMenuItem.Size = new System.Drawing.Size(184, 22);
             this.infoToolStripMenuItem.Text = "Info";
             // 
             // dowloadToolStripMenuItem
             // 
             this.dowloadToolStripMenuItem.Name = "dowloadToolStripMenuItem";
-            this.dowloadToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
+            this.dowloadToolStripMenuItem.Size = new System.Drawing.Size(184, 22);
             this.dowloadToolStripMenuItem.Text = "Dowload";
             // 
             // dowloadAsToolStripMenuItem
             // 
             this.dowloadAsToolStripMenuItem.Name = "dowloadAsToolStripMenuItem";
-            this.dowloadAsToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
+            this.dowloadAsToolStripMenuItem.Size = new System.Drawing.Size(184, 22);
             this.dowloadAsToolStripMenuItem.Text = "Download As...";
             // 
             // downloadToToolStripMenuItem
             // 
             this.downloadToToolStripMenuItem.Name = "downloadToToolStripMenuItem";
-            this.downloadToToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
+            this.downloadToToolStripMenuItem.Size = new System.Drawing.Size(184, 22);
             this.downloadToToolStripMenuItem.Text = "Download To...";
             // 
             // uploadToolStripMenuItem
             // 
             this.uploadToolStripMenuItem.Name = "uploadToolStripMenuItem";
-            this.uploadToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
+            this.uploadToolStripMenuItem.Size = new System.Drawing.Size(184, 22);
             this.uploadToolStripMenuItem.Text = "Upload";
-            // 
-            // synchronizeToolStripMenuItem
-            // 
-            this.synchronizeToolStripMenuItem.Name = "synchronizeToolStripMenuItem";
-            this.synchronizeToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
-            this.synchronizeToolStripMenuItem.Text = "Synchronize...";
             // 
             // deleteToolStripMenuItem
             // 
             this.deleteToolStripMenuItem.Name = "deleteToolStripMenuItem";
-            this.deleteToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
+            this.deleteToolStripMenuItem.Size = new System.Drawing.Size(184, 22);
             this.deleteToolStripMenuItem.Text = "Delete";
-            // 
-            // reverseToolStripMenuItem
-            // 
-            this.reverseToolStripMenuItem.Name = "reverseToolStripMenuItem";
-            this.reverseToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
-            this.reverseToolStripMenuItem.Text = "Revert";
-            // 
-            // restoreToolStripMenuItem
-            // 
-            this.restoreToolStripMenuItem.Name = "restoreToolStripMenuItem";
-            this.restoreToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
-            this.restoreToolStripMenuItem.Text = "Restore";
-            // 
-            // unlockVaultToolStripMenuItem
-            // 
-            this.unlockVaultToolStripMenuItem.Name = "unlockVaultToolStripMenuItem";
-            this.unlockVaultToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
-            this.unlockVaultToolStripMenuItem.Text = "Unlock Vault";
             // 
             // createArchiveToolStripMenuItem
             // 
             this.createArchiveToolStripMenuItem.Name = "createArchiveToolStripMenuItem";
-            this.createArchiveToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
+            this.createArchiveToolStripMenuItem.Size = new System.Drawing.Size(184, 22);
             this.createArchiveToolStripMenuItem.Text = "Create Archive";
             // 
             // expandArchiveToolStripMenuItem
             // 
             this.expandArchiveToolStripMenuItem.Name = "expandArchiveToolStripMenuItem";
-            this.expandArchiveToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
+            this.expandArchiveToolStripMenuItem.Size = new System.Drawing.Size(184, 22);
             this.expandArchiveToolStripMenuItem.Text = "Expand Archive";
             // 
             // exitToolStripMenuItem
             // 
             this.exitToolStripMenuItem.Name = "exitToolStripMenuItem";
-            this.exitToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
+            this.exitToolStripMenuItem.Size = new System.Drawing.Size(184, 22);
             this.exitToolStripMenuItem.Text = "Exit";
             this.exitToolStripMenuItem.Click += new System.EventHandler(this.exitToolStripMenuItem_Click);
             // 
@@ -412,37 +349,37 @@
             // cutToolStripMenuItem
             // 
             this.cutToolStripMenuItem.Name = "cutToolStripMenuItem";
-            this.cutToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.cutToolStripMenuItem.Size = new System.Drawing.Size(135, 22);
             this.cutToolStripMenuItem.Text = "Cut";
             // 
             // copyToolStripMenuItem
             // 
             this.copyToolStripMenuItem.Name = "copyToolStripMenuItem";
-            this.copyToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.copyToolStripMenuItem.Size = new System.Drawing.Size(135, 22);
             this.copyToolStripMenuItem.Text = "Copy";
             // 
             // copyURLToolStripMenuItem
             // 
             this.copyURLToolStripMenuItem.Name = "copyURLToolStripMenuItem";
-            this.copyURLToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.copyURLToolStripMenuItem.Size = new System.Drawing.Size(135, 22);
             this.copyURLToolStripMenuItem.Text = "Copy URL";
             // 
             // deleteToolStripMenuItem1
             // 
             this.deleteToolStripMenuItem1.Name = "deleteToolStripMenuItem1";
-            this.deleteToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
+            this.deleteToolStripMenuItem1.Size = new System.Drawing.Size(135, 22);
             this.deleteToolStripMenuItem1.Text = "Paste";
             // 
             // selectAllToolStripMenuItem
             // 
             this.selectAllToolStripMenuItem.Name = "selectAllToolStripMenuItem";
-            this.selectAllToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.selectAllToolStripMenuItem.Size = new System.Drawing.Size(135, 22);
             this.selectAllToolStripMenuItem.Text = "Select All";
             // 
             // preferencesToolStripMenuItem
             // 
             this.preferencesToolStripMenuItem.Name = "preferencesToolStripMenuItem";
-            this.preferencesToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.preferencesToolStripMenuItem.Size = new System.Drawing.Size(135, 22);
             this.preferencesToolStripMenuItem.Text = "Preferences";
             // 
             // viewToolStripMenuItem
@@ -480,8 +417,7 @@
             this.downloadToolStripMenuItem,
             this.uploadToolStripMenuItem1,
             this.transfersToolStripMenuItem,
-            this.logToolStripMenuItem,
-            this.cryptomatorToolStripMenuItem});
+            this.logToolStripMenuItem});
             this.customizeToolbarToolStripMenuItem.Name = "customizeToolbarToolStripMenuItem";
             this.customizeToolbarToolStripMenuItem.Size = new System.Drawing.Size(181, 22);
             this.customizeToolbarToolStripMenuItem.Text = "Customize Toolbar...";
@@ -569,12 +505,6 @@
             this.logToolStripMenuItem.Name = "logToolStripMenuItem";
             this.logToolStripMenuItem.Size = new System.Drawing.Size(188, 22);
             this.logToolStripMenuItem.Text = "Log";
-            // 
-            // cryptomatorToolStripMenuItem
-            // 
-            this.cryptomatorToolStripMenuItem.Name = "cryptomatorToolStripMenuItem";
-            this.cryptomatorToolStripMenuItem.Size = new System.Drawing.Size(188, 22);
-            this.cryptomatorToolStripMenuItem.Text = "Cryptomator";
             // 
             // columnToolStripMenuItem
             // 
@@ -706,67 +636,67 @@
             // refreshToolStripMenuItem1
             // 
             this.refreshToolStripMenuItem1.Name = "refreshToolStripMenuItem1";
-            this.refreshToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
+            this.refreshToolStripMenuItem1.Size = new System.Drawing.Size(169, 22);
             this.refreshToolStripMenuItem1.Text = "Refresh";
             // 
             // goToToolStripMenuItem
             // 
             this.goToToolStripMenuItem.Name = "goToToolStripMenuItem";
-            this.goToToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.goToToolStripMenuItem.Size = new System.Drawing.Size(169, 22);
             this.goToToolStripMenuItem.Text = "Go to Folder...";
             // 
             // backToolStripMenuItem
             // 
             this.backToolStripMenuItem.Name = "backToolStripMenuItem";
-            this.backToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.backToolStripMenuItem.Size = new System.Drawing.Size(169, 22);
             this.backToolStripMenuItem.Text = "Back";
             // 
             // forwardToolStripMenuItem
             // 
             this.forwardToolStripMenuItem.Name = "forwardToolStripMenuItem";
-            this.forwardToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.forwardToolStripMenuItem.Size = new System.Drawing.Size(169, 22);
             this.forwardToolStripMenuItem.Text = "Forward";
             // 
             // enclosingFolderToolStripMenuItem
             // 
             this.enclosingFolderToolStripMenuItem.Name = "enclosingFolderToolStripMenuItem";
-            this.enclosingFolderToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.enclosingFolderToolStripMenuItem.Size = new System.Drawing.Size(169, 22);
             this.enclosingFolderToolStripMenuItem.Text = "Enclosing  Folder";
             // 
             // insideToolStripMenuItem
             // 
             this.insideToolStripMenuItem.Name = "insideToolStripMenuItem";
-            this.insideToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.insideToolStripMenuItem.Size = new System.Drawing.Size(169, 22);
             this.insideToolStripMenuItem.Text = "Inside";
             // 
             // searchToolStripMenuItem
             // 
             this.searchToolStripMenuItem.Name = "searchToolStripMenuItem";
-            this.searchToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.searchToolStripMenuItem.Size = new System.Drawing.Size(169, 22);
             this.searchToolStripMenuItem.Text = "Search...";
             // 
             // sendCommandToolStripMenuItem
             // 
             this.sendCommandToolStripMenuItem.Name = "sendCommandToolStripMenuItem";
-            this.sendCommandToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.sendCommandToolStripMenuItem.Size = new System.Drawing.Size(169, 22);
             this.sendCommandToolStripMenuItem.Text = "Send Command...";
             // 
             // openInPuttyToolStripMenuItem1
             // 
             this.openInPuttyToolStripMenuItem1.Name = "openInPuttyToolStripMenuItem1";
-            this.openInPuttyToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
+            this.openInPuttyToolStripMenuItem1.Size = new System.Drawing.Size(169, 22);
             this.openInPuttyToolStripMenuItem1.Text = "Open in Putty";
             // 
             // stopToolStripMenuItem
             // 
             this.stopToolStripMenuItem.Name = "stopToolStripMenuItem";
-            this.stopToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.stopToolStripMenuItem.Size = new System.Drawing.Size(169, 22);
             this.stopToolStripMenuItem.Text = "Stop";
             // 
             // disconnectToolStripMenuItem
             // 
             this.disconnectToolStripMenuItem.Name = "disconnectToolStripMenuItem";
-            this.disconnectToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.disconnectToolStripMenuItem.Size = new System.Drawing.Size(169, 22);
             this.disconnectToolStripMenuItem.Text = "Disconnect";
             // 
             // bookMToolStripMenuItem
@@ -903,7 +833,6 @@
             this.tSbtnDowload,
             this.tSbtnUpload,
             this.tSbtnTransfers,
-            this.tSbtnUnlockVault,
             this.tSbtnLog,
             this.tSbtnDisconnect});
             this.tSMain.Location = new System.Drawing.Point(0, 24);
@@ -939,26 +868,19 @@
             this.tSsplbtnAction.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.refreshToolStripMenuItem2,
             this.newFolderToolStripMenuItem2,
-            this.newEncryptedVaultToolStripMenuItem1,
             this.newFileToolStripMenuItem1,
             this.newSymbolicLinkToolStripMenuItem1,
             this.renameToolStripMenuItem1,
             this.duplicateToolStripMenuItem1,
             this.copyURLToolStripMenuItem1,
             this.openURLToolStripMenuItem1,
-            this.shareToolStripMenuItem1,
-            this.requestFilesToolStripMenuItem,
             this.editWithToolStripMenuItem,
             this.infoToolStripMenuItem2,
             this.dowloadToolStripMenuItem1,
             this.dowloaToolStripMenuItem,
             this.downloadToToolStripMenuItem1,
             this.uploadToolStripMenuItem2,
-            this.sychronizeToolStripMenuItem,
             this.deleteToolStripMenuItem3,
-            this.revertToolStripMenuItem,
-            this.restoreToolStripMenuItem1,
-            this.unlockVaultToolStripMenuItem1,
             this.createArchiveToolStripMenuItem1,
             this.expandArchiveToolStripMenuItem1,
             this.newBrowserToolStripMenuItem1,
@@ -970,6 +892,120 @@
             this.tSsplbtnAction.Text = "Action";
             this.tSsplbtnAction.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
             this.tSsplbtnAction.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            // 
+            // refreshToolStripMenuItem2
+            // 
+            this.refreshToolStripMenuItem2.Name = "refreshToolStripMenuItem2";
+            this.refreshToolStripMenuItem2.Size = new System.Drawing.Size(184, 22);
+            this.refreshToolStripMenuItem2.Text = "Refresh";
+            // 
+            // newFolderToolStripMenuItem2
+            // 
+            this.newFolderToolStripMenuItem2.Name = "newFolderToolStripMenuItem2";
+            this.newFolderToolStripMenuItem2.Size = new System.Drawing.Size(184, 22);
+            this.newFolderToolStripMenuItem2.Text = "New Folder";
+            // 
+            // newFileToolStripMenuItem1
+            // 
+            this.newFileToolStripMenuItem1.Name = "newFileToolStripMenuItem1";
+            this.newFileToolStripMenuItem1.Size = new System.Drawing.Size(184, 22);
+            this.newFileToolStripMenuItem1.Text = "New File...";
+            // 
+            // newSymbolicLinkToolStripMenuItem1
+            // 
+            this.newSymbolicLinkToolStripMenuItem1.Name = "newSymbolicLinkToolStripMenuItem1";
+            this.newSymbolicLinkToolStripMenuItem1.Size = new System.Drawing.Size(184, 22);
+            this.newSymbolicLinkToolStripMenuItem1.Text = "New Symbolic Link...";
+            // 
+            // renameToolStripMenuItem1
+            // 
+            this.renameToolStripMenuItem1.Name = "renameToolStripMenuItem1";
+            this.renameToolStripMenuItem1.Size = new System.Drawing.Size(184, 22);
+            this.renameToolStripMenuItem1.Text = "Rename...";
+            // 
+            // duplicateToolStripMenuItem1
+            // 
+            this.duplicateToolStripMenuItem1.Name = "duplicateToolStripMenuItem1";
+            this.duplicateToolStripMenuItem1.Size = new System.Drawing.Size(184, 22);
+            this.duplicateToolStripMenuItem1.Text = "Duplicate...";
+            // 
+            // copyURLToolStripMenuItem1
+            // 
+            this.copyURLToolStripMenuItem1.Name = "copyURLToolStripMenuItem1";
+            this.copyURLToolStripMenuItem1.Size = new System.Drawing.Size(184, 22);
+            this.copyURLToolStripMenuItem1.Text = "Copy URL";
+            // 
+            // openURLToolStripMenuItem1
+            // 
+            this.openURLToolStripMenuItem1.Name = "openURLToolStripMenuItem1";
+            this.openURLToolStripMenuItem1.Size = new System.Drawing.Size(184, 22);
+            this.openURLToolStripMenuItem1.Text = "Open URL";
+            // 
+            // editWithToolStripMenuItem
+            // 
+            this.editWithToolStripMenuItem.Name = "editWithToolStripMenuItem";
+            this.editWithToolStripMenuItem.Size = new System.Drawing.Size(184, 22);
+            this.editWithToolStripMenuItem.Text = "Edit With";
+            // 
+            // infoToolStripMenuItem2
+            // 
+            this.infoToolStripMenuItem2.Name = "infoToolStripMenuItem2";
+            this.infoToolStripMenuItem2.Size = new System.Drawing.Size(184, 22);
+            this.infoToolStripMenuItem2.Text = "Info";
+            // 
+            // dowloadToolStripMenuItem1
+            // 
+            this.dowloadToolStripMenuItem1.Name = "dowloadToolStripMenuItem1";
+            this.dowloadToolStripMenuItem1.Size = new System.Drawing.Size(184, 22);
+            this.dowloadToolStripMenuItem1.Text = "Download";
+            // 
+            // dowloaToolStripMenuItem
+            // 
+            this.dowloaToolStripMenuItem.Name = "dowloaToolStripMenuItem";
+            this.dowloaToolStripMenuItem.Size = new System.Drawing.Size(184, 22);
+            this.dowloaToolStripMenuItem.Text = "Download As...";
+            // 
+            // downloadToToolStripMenuItem1
+            // 
+            this.downloadToToolStripMenuItem1.Name = "downloadToToolStripMenuItem1";
+            this.downloadToToolStripMenuItem1.Size = new System.Drawing.Size(184, 22);
+            this.downloadToToolStripMenuItem1.Text = "Download To...";
+            // 
+            // uploadToolStripMenuItem2
+            // 
+            this.uploadToolStripMenuItem2.Name = "uploadToolStripMenuItem2";
+            this.uploadToolStripMenuItem2.Size = new System.Drawing.Size(184, 22);
+            this.uploadToolStripMenuItem2.Text = "Upload...";
+            // 
+            // deleteToolStripMenuItem3
+            // 
+            this.deleteToolStripMenuItem3.Name = "deleteToolStripMenuItem3";
+            this.deleteToolStripMenuItem3.Size = new System.Drawing.Size(184, 22);
+            this.deleteToolStripMenuItem3.Text = "Delete";
+            // 
+            // createArchiveToolStripMenuItem1
+            // 
+            this.createArchiveToolStripMenuItem1.Name = "createArchiveToolStripMenuItem1";
+            this.createArchiveToolStripMenuItem1.Size = new System.Drawing.Size(184, 22);
+            this.createArchiveToolStripMenuItem1.Text = "Create Archive";
+            // 
+            // expandArchiveToolStripMenuItem1
+            // 
+            this.expandArchiveToolStripMenuItem1.Name = "expandArchiveToolStripMenuItem1";
+            this.expandArchiveToolStripMenuItem1.Size = new System.Drawing.Size(184, 22);
+            this.expandArchiveToolStripMenuItem1.Text = "Expand Archive";
+            // 
+            // newBrowserToolStripMenuItem1
+            // 
+            this.newBrowserToolStripMenuItem1.Name = "newBrowserToolStripMenuItem1";
+            this.newBrowserToolStripMenuItem1.Size = new System.Drawing.Size(184, 22);
+            this.newBrowserToolStripMenuItem1.Text = "New Browser";
+            // 
+            // newBookmarkToolStripMenuItem1
+            // 
+            this.newBookmarkToolStripMenuItem1.Name = "newBookmarkToolStripMenuItem1";
+            this.newBookmarkToolStripMenuItem1.Size = new System.Drawing.Size(184, 22);
+            this.newBookmarkToolStripMenuItem1.Text = "New Bookmark";
             // 
             // toolStripSeparator3
             // 
@@ -1086,16 +1122,6 @@
             this.tSbtnTransfers.Text = "Transfers";
             this.tSbtnTransfers.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
             // 
-            // tSbtnUnlockVault
-            // 
-            this.tSbtnUnlockVault.Image = ((System.Drawing.Image)(resources.GetObject("tSbtnUnlockVault.Image")));
-            this.tSbtnUnlockVault.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.tSbtnUnlockVault.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.tSbtnUnlockVault.Name = "tSbtnUnlockVault";
-            this.tSbtnUnlockVault.Size = new System.Drawing.Size(77, 56);
-            this.tSbtnUnlockVault.Text = "Unlock Vault";
-            this.tSbtnUnlockVault.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            // 
             // tSbtnLog
             // 
             this.tSbtnLog.Image = ((System.Drawing.Image)(resources.GetObject("tSbtnLog.Image")));
@@ -1105,6 +1131,16 @@
             this.tSbtnLog.Size = new System.Drawing.Size(36, 56);
             this.tSbtnLog.Text = "Log";
             this.tSbtnLog.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            // 
+            // tSbtnDisconnect
+            // 
+            this.tSbtnDisconnect.Alignment = System.Windows.Forms.ToolStripItemAlignment.Right;
+            this.tSbtnDisconnect.Image = ((System.Drawing.Image)(resources.GetObject("tSbtnDisconnect.Image")));
+            this.tSbtnDisconnect.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.tSbtnDisconnect.Name = "tSbtnDisconnect";
+            this.tSbtnDisconnect.Size = new System.Drawing.Size(70, 56);
+            this.tSbtnDisconnect.Text = "Disconnect";
+            this.tSbtnDisconnect.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
             // 
             // imageList1
             // 
@@ -1242,171 +1278,11 @@
             this.dataGridView1.Size = new System.Drawing.Size(887, 564);
             this.dataGridView1.TabIndex = 0;
             // 
-            // tSbtnDisconnect
+            // newSymbolicLinkToolStripMenuItem
             // 
-            this.tSbtnDisconnect.Alignment = System.Windows.Forms.ToolStripItemAlignment.Right;
-            this.tSbtnDisconnect.Image = ((System.Drawing.Image)(resources.GetObject("tSbtnDisconnect.Image")));
-            this.tSbtnDisconnect.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.tSbtnDisconnect.Name = "tSbtnDisconnect";
-            this.tSbtnDisconnect.Size = new System.Drawing.Size(70, 56);
-            this.tSbtnDisconnect.Text = "Disconnect";
-            this.tSbtnDisconnect.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            // 
-            // refreshToolStripMenuItem2
-            // 
-            this.refreshToolStripMenuItem2.Name = "refreshToolStripMenuItem2";
-            this.refreshToolStripMenuItem2.Size = new System.Drawing.Size(192, 22);
-            this.refreshToolStripMenuItem2.Text = "Refresh";
-            // 
-            // newFolderToolStripMenuItem2
-            // 
-            this.newFolderToolStripMenuItem2.Name = "newFolderToolStripMenuItem2";
-            this.newFolderToolStripMenuItem2.Size = new System.Drawing.Size(192, 22);
-            this.newFolderToolStripMenuItem2.Text = "New Folder";
-            // 
-            // newEncryptedVaultToolStripMenuItem1
-            // 
-            this.newEncryptedVaultToolStripMenuItem1.Name = "newEncryptedVaultToolStripMenuItem1";
-            this.newEncryptedVaultToolStripMenuItem1.Size = new System.Drawing.Size(192, 22);
-            this.newEncryptedVaultToolStripMenuItem1.Text = "New Encrypted Vault...";
-            // 
-            // newFileToolStripMenuItem1
-            // 
-            this.newFileToolStripMenuItem1.Name = "newFileToolStripMenuItem1";
-            this.newFileToolStripMenuItem1.Size = new System.Drawing.Size(192, 22);
-            this.newFileToolStripMenuItem1.Text = "New File...";
-            // 
-            // newSymbolicLinkToolStripMenuItem1
-            // 
-            this.newSymbolicLinkToolStripMenuItem1.Name = "newSymbolicLinkToolStripMenuItem1";
-            this.newSymbolicLinkToolStripMenuItem1.Size = new System.Drawing.Size(192, 22);
-            this.newSymbolicLinkToolStripMenuItem1.Text = "New Symbolic Link...";
-            // 
-            // renameToolStripMenuItem1
-            // 
-            this.renameToolStripMenuItem1.Name = "renameToolStripMenuItem1";
-            this.renameToolStripMenuItem1.Size = new System.Drawing.Size(192, 22);
-            this.renameToolStripMenuItem1.Text = "Rename...";
-            // 
-            // duplicateToolStripMenuItem1
-            // 
-            this.duplicateToolStripMenuItem1.Name = "duplicateToolStripMenuItem1";
-            this.duplicateToolStripMenuItem1.Size = new System.Drawing.Size(192, 22);
-            this.duplicateToolStripMenuItem1.Text = "Duplicate...";
-            // 
-            // copyURLToolStripMenuItem1
-            // 
-            this.copyURLToolStripMenuItem1.Name = "copyURLToolStripMenuItem1";
-            this.copyURLToolStripMenuItem1.Size = new System.Drawing.Size(192, 22);
-            this.copyURLToolStripMenuItem1.Text = "Copy URL";
-            // 
-            // openURLToolStripMenuItem1
-            // 
-            this.openURLToolStripMenuItem1.Name = "openURLToolStripMenuItem1";
-            this.openURLToolStripMenuItem1.Size = new System.Drawing.Size(192, 22);
-            this.openURLToolStripMenuItem1.Text = "Open URL";
-            // 
-            // shareToolStripMenuItem1
-            // 
-            this.shareToolStripMenuItem1.Name = "shareToolStripMenuItem1";
-            this.shareToolStripMenuItem1.Size = new System.Drawing.Size(192, 22);
-            this.shareToolStripMenuItem1.Text = "Share...";
-            // 
-            // requestFilesToolStripMenuItem
-            // 
-            this.requestFilesToolStripMenuItem.Name = "requestFilesToolStripMenuItem";
-            this.requestFilesToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
-            this.requestFilesToolStripMenuItem.Text = "Request files...";
-            // 
-            // editWithToolStripMenuItem
-            // 
-            this.editWithToolStripMenuItem.Name = "editWithToolStripMenuItem";
-            this.editWithToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
-            this.editWithToolStripMenuItem.Text = "Edit With";
-            // 
-            // infoToolStripMenuItem2
-            // 
-            this.infoToolStripMenuItem2.Name = "infoToolStripMenuItem2";
-            this.infoToolStripMenuItem2.Size = new System.Drawing.Size(192, 22);
-            this.infoToolStripMenuItem2.Text = "Info";
-            // 
-            // dowloadToolStripMenuItem1
-            // 
-            this.dowloadToolStripMenuItem1.Name = "dowloadToolStripMenuItem1";
-            this.dowloadToolStripMenuItem1.Size = new System.Drawing.Size(192, 22);
-            this.dowloadToolStripMenuItem1.Text = "Download";
-            // 
-            // dowloaToolStripMenuItem
-            // 
-            this.dowloaToolStripMenuItem.Name = "dowloaToolStripMenuItem";
-            this.dowloaToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
-            this.dowloaToolStripMenuItem.Text = "Download As...";
-            // 
-            // downloadToToolStripMenuItem1
-            // 
-            this.downloadToToolStripMenuItem1.Name = "downloadToToolStripMenuItem1";
-            this.downloadToToolStripMenuItem1.Size = new System.Drawing.Size(192, 22);
-            this.downloadToToolStripMenuItem1.Text = "Download To...";
-            // 
-            // uploadToolStripMenuItem2
-            // 
-            this.uploadToolStripMenuItem2.Name = "uploadToolStripMenuItem2";
-            this.uploadToolStripMenuItem2.Size = new System.Drawing.Size(192, 22);
-            this.uploadToolStripMenuItem2.Text = "Upload...";
-            // 
-            // sychronizeToolStripMenuItem
-            // 
-            this.sychronizeToolStripMenuItem.Name = "sychronizeToolStripMenuItem";
-            this.sychronizeToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
-            this.sychronizeToolStripMenuItem.Text = "Sychronize...";
-            // 
-            // deleteToolStripMenuItem3
-            // 
-            this.deleteToolStripMenuItem3.Name = "deleteToolStripMenuItem3";
-            this.deleteToolStripMenuItem3.Size = new System.Drawing.Size(192, 22);
-            this.deleteToolStripMenuItem3.Text = "Delete";
-            // 
-            // revertToolStripMenuItem
-            // 
-            this.revertToolStripMenuItem.Name = "revertToolStripMenuItem";
-            this.revertToolStripMenuItem.Size = new System.Drawing.Size(192, 22);
-            this.revertToolStripMenuItem.Text = "Revert";
-            // 
-            // restoreToolStripMenuItem1
-            // 
-            this.restoreToolStripMenuItem1.Name = "restoreToolStripMenuItem1";
-            this.restoreToolStripMenuItem1.Size = new System.Drawing.Size(192, 22);
-            this.restoreToolStripMenuItem1.Text = "Restore";
-            // 
-            // unlockVaultToolStripMenuItem1
-            // 
-            this.unlockVaultToolStripMenuItem1.Name = "unlockVaultToolStripMenuItem1";
-            this.unlockVaultToolStripMenuItem1.Size = new System.Drawing.Size(192, 22);
-            this.unlockVaultToolStripMenuItem1.Text = "Unlock Vault";
-            // 
-            // createArchiveToolStripMenuItem1
-            // 
-            this.createArchiveToolStripMenuItem1.Name = "createArchiveToolStripMenuItem1";
-            this.createArchiveToolStripMenuItem1.Size = new System.Drawing.Size(192, 22);
-            this.createArchiveToolStripMenuItem1.Text = "Create Archive";
-            // 
-            // expandArchiveToolStripMenuItem1
-            // 
-            this.expandArchiveToolStripMenuItem1.Name = "expandArchiveToolStripMenuItem1";
-            this.expandArchiveToolStripMenuItem1.Size = new System.Drawing.Size(192, 22);
-            this.expandArchiveToolStripMenuItem1.Text = "Expand Archive";
-            // 
-            // newBrowserToolStripMenuItem1
-            // 
-            this.newBrowserToolStripMenuItem1.Name = "newBrowserToolStripMenuItem1";
-            this.newBrowserToolStripMenuItem1.Size = new System.Drawing.Size(192, 22);
-            this.newBrowserToolStripMenuItem1.Text = "New Browser";
-            // 
-            // newBookmarkToolStripMenuItem1
-            // 
-            this.newBookmarkToolStripMenuItem1.Name = "newBookmarkToolStripMenuItem1";
-            this.newBookmarkToolStripMenuItem1.Size = new System.Drawing.Size(192, 22);
-            this.newBookmarkToolStripMenuItem1.Text = "New Bookmark";
+            this.newSymbolicLinkToolStripMenuItem.Name = "newSymbolicLinkToolStripMenuItem";
+            this.newSymbolicLinkToolStripMenuItem.Size = new System.Drawing.Size(184, 22);
+            this.newSymbolicLinkToolStripMenuItem.Text = "New Symbolic Link...";
             // 
             // FormMain
             // 
@@ -1449,27 +1325,20 @@
         private System.Windows.Forms.ToolStripMenuItem openConnectionToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem newDowloadToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem newFolderToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem newEncryptedVaultToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem newFileToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem newSymbolicLinkToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem renameToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem duplicateToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem openURLToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem shareToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem fileWithToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem infoToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem dowloadToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem dowloadAsToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem downloadToToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem uploadToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem synchronizeToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem deleteToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem reverseToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem bookMToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem windowsToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem helpToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem restoreToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem unlockVaultToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem createArchiveToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem expandArchiveToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem exitToolStripMenuItem;
@@ -1499,7 +1368,6 @@
         private System.Windows.Forms.ToolStripMenuItem uploadToolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem transfersToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem logToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem cryptomatorToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem filenameToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem sizeToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem modifiedToolStripMenuItem;
@@ -1569,36 +1437,29 @@
         private System.Windows.Forms.ToolStripButton tSbtnDowload;
         private System.Windows.Forms.ToolStripButton tSbtnUpload;
         private System.Windows.Forms.ToolStripButton tSbtnTransfers;
-        private System.Windows.Forms.ToolStripButton tSbtnUnlockVault;
         private System.Windows.Forms.ToolStripButton tSbtnLog;
         private System.Windows.Forms.ToolStripSplitButton tSsplbtnEdil;
         private System.Windows.Forms.ToolStripButton tSbtnDisconnect;
         private System.Windows.Forms.ToolStripMenuItem refreshToolStripMenuItem2;
         private System.Windows.Forms.ToolStripMenuItem newFolderToolStripMenuItem2;
-        private System.Windows.Forms.ToolStripMenuItem newEncryptedVaultToolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem newFileToolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem newSymbolicLinkToolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem renameToolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem duplicateToolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem copyURLToolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem openURLToolStripMenuItem1;
-        private System.Windows.Forms.ToolStripMenuItem shareToolStripMenuItem1;
-        private System.Windows.Forms.ToolStripMenuItem requestFilesToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem editWithToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem infoToolStripMenuItem2;
         private System.Windows.Forms.ToolStripMenuItem dowloadToolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem dowloaToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem downloadToToolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem uploadToolStripMenuItem2;
-        private System.Windows.Forms.ToolStripMenuItem sychronizeToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem deleteToolStripMenuItem3;
-        private System.Windows.Forms.ToolStripMenuItem revertToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem restoreToolStripMenuItem1;
-        private System.Windows.Forms.ToolStripMenuItem unlockVaultToolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem createArchiveToolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem expandArchiveToolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem newBrowserToolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem newBookmarkToolStripMenuItem1;
+        private System.Windows.Forms.ToolStripMenuItem newSymbolicLinkToolStripMenuItem;
     }
 }
 
