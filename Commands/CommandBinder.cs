@@ -13,6 +13,7 @@ namespace SaFeTP.Commands
     {
         private readonly List<KeyValuePair<UiCommand, ToolStripItem>> _bindings =
             new List<KeyValuePair<UiCommand, ToolStripItem>>();
+        private readonly Dictionary<string, UiCommand> _byName = new Dictionary<string, UiCommand>();
         private readonly Action<UiCommand, Exception> _onError;
 
         public CommandBinder(Action<UiCommand, Exception> onError)
@@ -20,8 +21,10 @@ namespace SaFeTP.Commands
             _onError = onError;
         }
 
+        /// <summary>Gắn command vào các nút. Gọi không kèm nút thì chỉ đăng ký tên (dùng với Find).</summary>
         public UiCommand Bind(UiCommand command, params ToolStripItem[] items)
         {
+            if (!_byName.ContainsKey(command.Name)) _byName[command.Name] = command;
             foreach (var item in items.Where(i => i != null))
             {
                 _bindings.Add(new KeyValuePair<UiCommand, ToolStripItem>(command, item));
@@ -32,6 +35,13 @@ namespace SaFeTP.Commands
                 else item.Click += async (s, e) => await RunAsync(command);
             }
             return command;
+        }
+
+        /// <summary>Tìm command đã đăng ký theo tên (để gắn thêm vào menu chuột phải...).</summary>
+        public UiCommand Find(string name)
+        {
+            UiCommand command;
+            return _byName.TryGetValue(name, out command) ? command : null;
         }
 
         public async System.Threading.Tasks.Task RunAsync(UiCommand command)

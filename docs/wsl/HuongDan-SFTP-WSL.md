@@ -37,6 +37,9 @@ wsl --shutdown     # chạy ở PowerShell, rồi mở lại Ubuntu
 PowerShell (không cần admin):
 
 ```powershell
+# Tạo thư mục .ssh nếu chưa có (không có thì ssh-keygen báo "No such file or directory")
+mkdir -Force $env:USERPROFILE\.ssh
+
 # Key ed25519 KHÔNG passphrase (nhấn Enter 2 lần khi hỏi passphrase)
 ssh-keygen -t ed25519 -f $env:USERPROFILE\.ssh\safetp_ed25519
 
@@ -52,7 +55,7 @@ File **không có .pub** là private key, chọn file đó trong app. SSH.NET 20
 Trong Ubuntu (WSL), ổ `E:` nằm ở `/mnt/e`. Thay `<TenWindows>` bằng tên user Windows của bạn:
 
 ```bash
-tr -d '\r' < /mnt/e/repos/WinForm/DoAnIT008/docs/wsl/setup-sftp-wsl.sh \
+tr -d '\r' < /mnt/e/repos/WinForm/DoAnIT008Claude/docs/wsl/setup-sftp-wsl.sh \
   | sudo PUBKEY=/mnt/c/Users/<TenWindows>/.ssh/safetp_ed25519.pub bash
 ```
 
@@ -80,16 +83,20 @@ Chạy lại script lúc nào cũng được, nó sẽ tạo lại `test-data` s
 
 ## 4. Kết nối từ Windows
 
-### Thông số nhập vào app
+### Thông số nhập vào app (hộp thoại "Mở kết nối")
 
 | Trường | Giá trị |
 |---|---|
-| Protocol | SFTP |
-| Host | `localhost` (hoặc `127.0.0.1`) |
-| Port | `2222` |
-| Username | `sftptest` |
-| Password | `sftp123` |
-| Private key | `C:\Users\<TenWindows>\.ssh\safetp_ed25519` (khi test đăng nhập bằng key) |
+| Giao thức | SFTP |
+| Server | `localhost` (hoặc `127.0.0.1`) |
+| Cổng | `2222` (mặc định là 22, nhớ đổi) |
+| Tài khoản | `sftptest` |
+| Xác thực = Mật khẩu | Mật khẩu: `sftp123` |
+| Xác thực = Private key | Private key: `C:\Users\<TenWindows>\.ssh\safetp_ed25519`, ô Mật khẩu để trống. Với key RSA có passphrase thì nhập passphrase vào ô **Mật khẩu** |
+| Thư mục | để trống (vào home) hoặc `/home/sftptest/test-data` |
+| Mã ký tự | utf-8 |
+
+URL tương ứng: `sftp://sftptest@localhost:2222/`
 
 WSL2 tự chuyển `localhost` của Windows vào WSL, nên thường không cần IP. Nếu `localhost` không vào được:
 
@@ -166,10 +173,11 @@ Cột "Kiểm tra trên server" là lệnh chạy trong Ubuntu để xác nhận
 - [ ] Sai port (vd 2223) → báo "không kết nối được / bị từ chối"
 - [ ] Sai host (vd `khongtontai.local`) → báo "Không tìm thấy server" (`ErrorMessages`)
 - [ ] Tắt server (`sudo systemctl stop ssh`) rồi kết nối → báo lỗi, không treo UI
-- [ ] Lần đầu kết nối → hiện hộp thoại host key, fingerprint **khớp** với dòng script in ra
+- [ ] Lần đầu kết nối → hiện hộp thoại host key (`HostKeyPrompt`), fingerprint **khớp** với dòng script in ra
 - [ ] Đổi host key để test cảnh báo "host key thay đổi":
   `sudo rm /etc/ssh/ssh_host_* && sudo ssh-keygen -A && sudo systemctl restart ssh`
 - [ ] Disconnect → các nút thao tác bị tắt
+- [ ] Tick "Lưu mật khẩu" + "Thêm vào Bookmark" → mở lại app, kết nối từ Bookmark không phải gõ lại mật khẩu
 - [ ] Đăng nhập bằng key ed25519 (không passphrase)
 - [ ] Đăng nhập bằng key RSA có passphrase: đúng passphrase / sai passphrase
 - [ ] Chọn key không có trong `authorized_keys` → báo lỗi xác thực

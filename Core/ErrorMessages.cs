@@ -17,7 +17,7 @@ namespace SaFeTP.Core
                 return "Không thống nhất được thuật toán mã hoá với server.";
             if (ex is SshConnectionException) return "Mất kết nối SSH: " + ex.Message;
             if (ex is SftpPermissionDeniedException) return "Không có quyền thực hiện thao tác này trên server.";
-            if (ex is SftpPathNotFoundException) return "Không tìm thấy đường dẫn trên server.";
+            if (ex is SftpPathNotFoundException) return "Không tìm thấy tệp hoặc thư mục trên server (có thể đã bị xoá, đổi tên, hoặc là liên kết bị hỏng).";
             if (ex is SshOperationTimeoutException) return "Hết thời gian chờ server phản hồi.";
             if (ex is SocketException sock)
             {
@@ -35,6 +35,15 @@ namespace SaFeTP.Core
             }
             if (ex is ProxyException) return "Lỗi proxy: " + ex.Message;
             return ex.Message;
+        }
+
+        /// <summary>Lỗi do đường dẫn không tồn tại (SFTP: SSH_FX_NO_SUCH_FILE, FTP: 550).</summary>
+        public static bool IsNotFound(Exception ex)
+        {
+            if (ex is AggregateException agg && agg.InnerException != null) ex = agg.InnerException;
+            if (ex is SftpPathNotFoundException || ex is System.IO.FileNotFoundException) return true;
+            return ex is WebException web && web.Response is FtpWebResponse ftp
+                && ftp.StatusCode == FtpStatusCode.ActionNotTakenFileUnavailable;
         }
     }
 }

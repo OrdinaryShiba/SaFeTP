@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Dựng SFTP server (OpenSSH) trong Ubuntu/WSL để test SaFeTP.
 # Cách chạy (trong Ubuntu WSL):
-#   tr -d '\r' < /mnt/e/repos/WinForm/DoAnIT008/docs/wsl/setup-sftp-wsl.sh | sudo bash
+#   tr -d '\r' < /mnt/e/repos/WinForm/DoAnIT008Claude/docs/wsl/setup-sftp-wsl.sh | sudo bash
 # Tuỳ chọn (đặt trước "bash"):
 #   PORT=2222  USER_NAME=sftptest  USER_PASS=sftp123
 #   PUBKEY=/mnt/c/Users/<TenWindows>/.ssh/safetp_ed25519.pub   (cài key để test đăng nhập bằng key)

@@ -108,7 +108,22 @@ namespace SaFeTP.Services
             return IsConnected && _sftp.Exists(path);
         }
 
-        protected override void CreateDirectoryCore(string path) { _sftp.CreateDirectory(path); }
+        protected override void CreateDirectoryCore(string path) {
+            // Loại bỏ dấu '/' hoặc '\' ở cuối nếu có để tránh bị thành "folder/ (1)"
+            string basePath = path.TrimEnd('/', '\\');
+            string targetPath = basePath;
+            int counter = 1;
+
+            // Dùng chính đối tượng _sftp để kiểm tra đường dẫn đã tồn tại chưa
+            while (_sftp.Exists(targetPath))
+            {
+                targetPath = $"{basePath} ({counter})";
+                counter++;
+            }
+
+            // Truyền đường dẫn mới (không trùng) vào hàm của thư viện
+            _sftp.CreateDirectory(targetPath);
+        }
         protected override void DeleteFileCore(string path) { _sftp.DeleteFile(path); }
         protected override void DeleteDirectoryCore(string path) { _sftp.DeleteDirectory(path); }
         protected override void RenameCore(string oldPath, string newPath) { _sftp.RenameFile(oldPath, newPath); }
