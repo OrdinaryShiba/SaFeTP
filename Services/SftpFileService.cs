@@ -24,7 +24,15 @@ namespace SaFeTP.Services
         {
             _hostKeyVerifier = hostKeyVerifier;
         }
-
+        private void CleanupSftp()
+        {
+            if (_sftp != null)
+            {
+                _sftp.HostKeyReceived -= OnHostKeyReceived;
+                try { _sftp.Dispose(); } catch { /* Bỏ qua lỗi khi giải phóng */ }
+                _sftp = null;
+            }
+        }
         public override bool IsConnected
         {
             get { return _sftp != null && _sftp.IsConnected; }
@@ -41,11 +49,20 @@ namespace SaFeTP.Services
 
         protected override void ConnectCore()
         {
-            _connectionInfo = BuildConnectionInfo();
-            _sftp = new SftpClient(_connectionInfo);
-            _sftp.HostKeyReceived += OnHostKeyReceived;
-            _sftp.Connect();
-            HomeDirectory = _sftp.WorkingDirectory;
+            try
+            {
+                _connectionInfo = BuildConnectionInfo();
+                _sftp = new SftpClient(_connectionInfo);
+                _sftp.HostKeyReceived += OnHostKeyReceived;
+                _sftp.Connect();
+                HomeDirectory = _sftp.WorkingDirectory;
+            }
+            catch (Exception ex)
+            {
+                _sftp.Disconnect();
+                CleanupSftp();
+                throw new Exception(ErrorMessages.Describe(ex), ex);
+            }
         }
 
         private ConnectionInfo BuildConnectionInfo()
