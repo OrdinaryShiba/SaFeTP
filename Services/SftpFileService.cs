@@ -59,7 +59,6 @@ namespace SaFeTP.Services
             }
             catch (Exception ex)
             {
-                _sftp.Disconnect();
                 CleanupSftp();
                 throw new Exception(ErrorMessages.Describe(ex), ex);
             }
