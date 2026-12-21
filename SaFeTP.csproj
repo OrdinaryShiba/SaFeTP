@@ -186,6 +186,7 @@
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Forms\HostKeyPrompt.cs" />
+    <Compile Include="Models\AppSettings.cs" />
     <Compile Include="Models\ConnectionProfile.cs" />
     <Compile Include="Models\Protocol.cs" />
     <Compile Include="Models\RemoteItem.cs" />
