@@ -9,6 +9,7 @@ namespace SaFeTP.Forms
         public FormInputText()
         {
             InitializeComponent();
+            lblPrompt.UseMnemonic = false; // tên tệp có dấu '&' phải hiện đúng, không bị coi là phím tắt
         }
 
         public string Value
@@ -33,9 +34,11 @@ namespace SaFeTP.Forms
         private void FormInputText_Shown(object sender, EventArgs e)
         {
             // Chọn sẵn phần tên (không gồm đuôi) giống Finder/CyberDuck khi đổi tên.
-            var dot = txtValue.Text.LastIndexOf('.');
+            // Với đường dẫn hoặc URL (có dấu '/') thì chọn hết, vì dấu chấm không phải đuôi tệp.
+            var text = txtValue.Text;
+            var dot = text.IndexOf('/') >= 0 ? -1 : text.LastIndexOf('.');
             txtValue.Focus();
-            txtValue.Select(0, dot > 0 ? dot : txtValue.Text.Length);
+            txtValue.Select(0, dot > 0 ? dot : text.Length);
         }
     }
 }
