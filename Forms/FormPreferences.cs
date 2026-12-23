@@ -1,4 +1,5 @@
 ﻿using System;
+using System.IO;
 using System.Windows.Forms;
 using SaFeTP.Models;
 
@@ -54,14 +55,56 @@ namespace SaFeTP.Forms
 
         private void btnOK_Click(object sender, EventArgs e)
         {
-            _settings.DownloadFolder = txtDownloadFolder.Text.Trim();
-            _settings.EditorPath = txtEditor.Text.Trim();
-            _settings.PuttyPath = txtPutty.Text.Trim();
+            var folder = txtDownloadFolder.Text.Trim();
+            if (!EnsureDownloadFolder(folder))
+            {
+                txtDownloadFolder.Focus();
+                return;
+            }
+
+            // Để trống thì quay về chương trình mặc định.
+            var defaults = new AppSettings();
+            var editor = txtEditor.Text.Trim();
+            var putty = txtPutty.Text.Trim();
+            _settings.DownloadFolder = folder;
+            _settings.EditorPath = editor.Length > 0 ? editor : defaults.EditorPath;
+            _settings.PuttyPath = putty.Length > 0 ? putty : defaults.PuttyPath;
             _settings.MaxConcurrentTransfers = (int)numConcurrent.Value;
             _settings.MaxHistoryItems = (int)numHistory.Value;
             _settings.ShowHiddenFiles = chkShowHidden.Checked;
             _settings.ConfirmDelete = chkConfirmDelete.Checked;
             DialogResult = DialogResult.OK;
+        }
+
+        /// <summary>Kiểm tra thư mục tải về; chưa có thì hỏi để tạo. Trả về false nếu không dùng được.</summary>
+        private bool EnsureDownloadFolder(string folder)
+        {
+            if (folder.Length == 0)
+            {
+                ShowWarning("Vui lòng chọn thư mục tải về.");
+                return false;
+            }
+            if (Directory.Exists(folder)) return true;
+
+            var answer = MessageBox.Show(this, "Thư mục \"" + folder + "\" chưa tồn tại. Tạo mới?", Text,
+                MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+            if (answer != DialogResult.Yes) return false;
+            try
+            {
+                Directory.CreateDirectory(folder);
+                return true;
+            }
+            catch (Exception ex) when (ex is IOException || ex is UnauthorizedAccessException
+                || ex is ArgumentException || ex is NotSupportedException)
+            {
+                ShowWarning("Không tạo được thư mục: " + ex.Message);
+                return false;
+            }
+        }
+
+        private void ShowWarning(string message)
+        {
+            MessageBox.Show(this, message, Text, MessageBoxButtons.OK, MessageBoxIcon.Warning);
         }
     }
 }

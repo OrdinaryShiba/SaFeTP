@@ -19,6 +19,9 @@ namespace SaFeTP.Forms
             InitializeComponent();
             _item = item;
 
+            // Tên tệp có dấu '&' phải hiện đúng, không bị coi là phím tắt.
+            lblName.UseMnemonic = lblPath.UseMnemonic = lblOwner.UseMnemonic = false;
+
             Text = "Thông tin - " + item.Name;
             lblName.Text = item.Name;
             lblPath.Text = item.FullPath;
@@ -31,6 +34,7 @@ namespace SaFeTP.Forms
             txtMode.ReadOnly = !canChangePermissions;
             btnApply.Visible = canChangePermissions;
             lblHint.Visible = canChangePermissions;
+            UpdateModeText(); // server không trả về quyền thì ô trống, TextChanged không tự chạy
         }
 
         /// <summary>Quyền mới (dạng số) nếu người dùng bấm Áp dụng.</summary>
@@ -50,10 +54,15 @@ namespace SaFeTP.Forms
 
         private void txtMode_TextChanged(object sender, EventArgs e)
         {
+            UpdateModeText();
+        }
+
+        private void UpdateModeText()
+        {
             var mode = ParseOctal(txtMode.Text);
             lblModeText.Text = mode.HasValue
                 ? new RemoteItem { Name = _item.Name, IsDirectory = _item.IsDirectory, Permissions = mode.Value & 0x1FF }.PermissionsText
-                : "không hợp lệ";
+                : txtMode.Text.Trim().Length == 0 ? "-" : "không hợp lệ";
             btnApply.Enabled = mode.HasValue;
         }
 

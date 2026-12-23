@@ -15,7 +15,7 @@ namespace SaFeTP.Forms
             using (var form = new FormTextViewer())
             {
                 form.Text = title;
-                form.rtbText.Text = string.IsNullOrEmpty(text) ? "(không có kết quả)" : text.Replace("\n", "\r\n");
+                form.rtbText.Text = string.IsNullOrEmpty(text) ? "(không có kết quả)" : text.Replace("\r\n", "\n").Replace("\n", "\r\n");
                 form.ShowDialog(owner);
             }
         }
