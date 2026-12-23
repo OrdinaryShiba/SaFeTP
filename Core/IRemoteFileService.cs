@@ -49,7 +49,7 @@ namespace SaFeTP.Core
         void CreateSymbolicLink(string targetPath, string linkPath);
 
         /// <summary>Chạy lệnh shell trên server (chỉ SFTP/SSH). Trả về stdout + stderr.</summary>
-        string ExecuteCommand(string command);
+        string ExecuteCommand(string command, bool throwOnError = false);
 
         Stream OpenRead(string path);
         Stream OpenWrite(string path);

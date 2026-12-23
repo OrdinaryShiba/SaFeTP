@@ -103,14 +103,16 @@ namespace SaFeTP.Services
         {
             if (!Navigation.CanGoBack) return;
             var path = Navigation.Back();
-            await NavigateAsync(path, false);
+            try { await NavigateAsync(path, false); }
+            catch { Navigation.Forward(); throw; } // không mở được thì giữ nguyên vị trí cũ
         }
 
         public async Task GoForwardAsync()
         {
             if (!Navigation.CanGoForward) return;
             var path = Navigation.Forward();
-            await NavigateAsync(path, false);
+            try { await NavigateAsync(path, false); }
+            catch { Navigation.Back(); throw; }
         }
 
         // ---------- Thao tác tệp ----------
@@ -180,10 +182,10 @@ namespace SaFeTP.Services
             return RunAsync(s => s.GetItem(path));
         }
 
-        public Task<string> ExecuteCommandAsync(string command)
+        public Task<string> ExecuteCommandAsync(string command, bool throwOnError = false)
         {
             var cd = "cd " + RemotePath.ShellQuote(CurrentPath) + " && ";
-            return RunAsync(s => s.ExecuteCommand(cd + command));
+            return RunAsync(s => s.ExecuteCommand(cd + command, throwOnError));
         }
 
         /// <summary>Nhân bản tệp/thư mục ngay trên server (cp -r).</summary>
@@ -191,7 +193,7 @@ namespace SaFeTP.Services
         {
             ValidateName(newName);
             var target = RemotePath.Combine(RemotePath.GetParent(item.FullPath), newName);
-            await RunAsync(s => s.ExecuteCommand("cp -rp " + RemotePath.ShellQuote(item.FullPath) + " " + RemotePath.ShellQuote(target)));
+            await RunAsync(s => s.ExecuteCommand("cp -rp " + RemotePath.ShellQuote(item.FullPath) + " " + RemotePath.ShellQuote(target), true));
             await RefreshAfterChangeAsync();
         }
 
@@ -211,7 +213,7 @@ namespace SaFeTP.Services
                 {
                     var target = RemotePath.Combine(destination, item.Name);
                     if (cut) s.Rename(item.FullPath, target);
-                    else s.ExecuteCommand("cp -rp " + RemotePath.ShellQuote(item.FullPath) + " " + RemotePath.ShellQuote(target));
+                    else s.ExecuteCommand("cp -rp " + RemotePath.ShellQuote(item.FullPath) + " " + RemotePath.ShellQuote(target), true);
                 }
             });
             if (cut) clipboard.Clear();
@@ -224,7 +226,7 @@ namespace SaFeTP.Services
         {
             ValidateName(archiveName);
             var names = string.Join(" ", items.Select(i => RemotePath.ShellQuote(i.Name)));
-            await ExecuteCommandAsync("tar -czf " + RemotePath.ShellQuote(archiveName) + " " + names);
+            await ExecuteCommandAsync("tar -czf " + RemotePath.ShellQuote(archiveName) + " " + names, true);
             await RefreshAfterChangeAsync();
         }
 
@@ -240,7 +242,7 @@ namespace SaFeTP.Services
             else if (name.EndsWith(".gz")) command = "gunzip -k " + file;
             else throw new NotSupportedException("Không nhận dạng được định dạng nén của " + archive.Name);
 
-            await ExecuteCommandAsync(command);
+            await ExecuteCommandAsync(command, true);
             await RefreshAfterChangeAsync();
         }
 
