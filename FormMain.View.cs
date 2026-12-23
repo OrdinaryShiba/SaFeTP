@@ -166,7 +166,7 @@ namespace SaFeTP
                 { actionToolStripMenuItem, tSsplbtnAction },
                 { infoToolStripMenuItem1, tSbtnGetInfo },
                 { refreshToolStripMenuItem, tSbtnRefresh },
-                { editToolStripMenuItem1, tSsplbtnEdil },
+                { editToolStripMenuItem1, tSsplbtnEdit },
                 { openInWebBrowserToolStripMenuItem, tSbtnOpenBrowser },
                 { openInPuttyToolStripMenuItem, tSbtnOpenSomething },
                 { newFolderToolStripMenuItem1, tSbtnNewFolder },

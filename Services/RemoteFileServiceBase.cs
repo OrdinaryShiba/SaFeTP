@@ -1,11 +1,10 @@
-﻿using SaFeTP.Core;
-using SaFeTP.Models;
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Threading;
-using System.Windows.Forms;
+using SaFeTP.Core;
+using SaFeTP.Models;
 
 namespace SaFeTP.Services
 {
@@ -62,18 +61,10 @@ namespace SaFeTP.Services
         // ---------- Phần công khai (dùng chung) ----------
         public void Connect()
         {
-            try
-            {
-                ThrowIfDisposed();
-                Log?.Write(LogLevel.Info, "Đang kết nối " + Profile.ToUrl("/") + " ...");
-                ConnectCore();
-                Log?.Write(LogLevel.Info, "Đã kết nối. Thư mục home: " + HomeDirectory);
-            }
-            catch(Exception ex)
-            {
-                Log?.Write(LogLevel.Error, "Kết nối thất bại: " + ErrorMessages.Describe(ex));
-                throw; // để UI báo đúng lý do và không lưu kết nối hỏng vào History
-            }
+            ThrowIfDisposed();
+            Log?.Write(LogLevel.Info, "Đang kết nối " + Profile.ToUrl("/") + " ...");
+            ConnectCore();
+            Log?.Write(LogLevel.Info, "Đã kết nối. Thư mục home: " + HomeDirectory);
         }
 
         public void Disconnect()

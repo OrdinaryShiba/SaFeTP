@@ -111,7 +111,7 @@ namespace SaFeTP
             // Sửa tệp bằng trình soạn thảo: dùng ở menu chuột phải của lưới (không gắn vào toolbar).
             b.Bind(new UiCommand("Edit", () => EditAsync(Settings.EditorPath), singleFile));
             // Nút Edit trên toolbar: bấm vào mở danh sách giống menu Edit (xem FormMain.Toolbar.cs).
-            b.Bind(new UiCommand("Edit Menu", () => tSsplbtnEdil.ShowDropDown()), tSsplbtnEdil);
+            b.Bind(new UiCommand("Edit Menu", () => tSsplbtnEdit.ShowDropDown()), tSsplbtnEdit);
             b.Bind(new UiCommand("Action", () => tSsplbtnAction.ShowDropDown()), tSsplbtnAction);
 
             // ================= Bookmark =================

@@ -25,7 +25,7 @@ namespace SaFeTP
         /// </summary>
         private void SetupEditDropDown()
         {
-            var items = tSsplbtnEdil.DropDownItems;
+            var items = tSsplbtnEdit.DropDownItems;
             items.Clear();
             AddCommandItem(items, "Cut", cutToolStripMenuItem.Text, "Ctrl+X", cutToolStripMenuItem.Image);
             AddCommandItem(items, "Copy", copyToolStripMenuItem.Text, "Ctrl+C", copyToolStripMenuItem.Image);
@@ -35,8 +35,8 @@ namespace SaFeTP
             AddSeparator(items);
             AddCommandItem(items, "Preferences", preferencesToolStripMenuItem.Text, "Ctrl+,", preferencesToolStripMenuItem.Image);
 
-            tSsplbtnEdil.DropDownOpening += (s, e) => _commands.RefreshStates();
-            tSsplbtnEdil.ToolTipText = "Edit: Cut, Copy, Copy URL, Paste, Select All, Preferences";
+            tSsplbtnEdit.DropDownOpening += (s, e) => _commands.RefreshStates();
+            tSsplbtnEdit.ToolTipText = "Edit: Cut, Copy, Copy URL, Paste, Select All, Preferences";
         }
 
         // ===================== Quick Connect =====================
