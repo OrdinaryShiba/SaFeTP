@@ -51,7 +51,10 @@ namespace SaFeTP.Services
 
         public TransferItem EnqueueDownload(ConnectionProfile profile, RemoteItem remote, string localPath)
         {
-            var item = new TransferItem(profile.Clone(false), TransferDirection.Download, localPath, remote.FullPath);
+            var item = new TransferItem(profile.Clone(false), TransferDirection.Download, localPath, remote.FullPath)
+            {
+                Source = remote
+            };
             Start(item, svc => RunDownload(svc, item, remote));
             return item;
         }

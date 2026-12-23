@@ -105,16 +105,9 @@ namespace SaFeTP.Forms
                 }
                 else
                 {
-                    // TransferItem không lưu RemoteItem gốc: dựng lại từ đường dẫn. Thư mục tải dở
-                    // đã có sẵn ở máy nên dùng nó để biết đây là thư mục hay tệp.
-                    var remote = new RemoteItem
-                    {
-                        Name = t.Name,
-                        FullPath = t.RemotePath,
-                        Size = t.TotalBytes,
-                        IsDirectory = Directory.Exists(t.LocalPath)
-                    };
-                    _manager.EnqueueDownload(t.Profile, remote, t.LocalPath);
+                    // Dùng lại RemoteItem gốc. Không đoán theo thư mục ở máy, vì nếu lỗi ngay lúc
+                    // kết nối thì thư mục đó chưa được tạo và sẽ bị tải nhầm như một tệp.
+                    _manager.EnqueueDownload(t.Profile, t.Source, t.LocalPath);
                 }
             }
             refreshTimer_Tick(this, EventArgs.Empty);
@@ -216,6 +209,8 @@ namespace SaFeTP.Forms
             var path = item.LocalPath;
             if (File.Exists(path)) Process.Start("explorer.exe", "/select,\"" + path + "\"");
             else if (Directory.Exists(path)) Process.Start("explorer.exe", "\"" + path + "\"");
+            else MessageBox.Show(this, "Không tìm thấy \"" + path + "\" trên máy. Tệp có thể chưa tải xong hoặc đã bị xoá.",
+                Text, MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
         private void FormTransfers_FormClosing(object sender, FormClosingEventArgs e)

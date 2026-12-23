@@ -49,6 +49,9 @@ namespace SaFeTP.Models
         public long TotalBytes { get; set; }
         public string Error { get; set; }
 
+        /// <summary>Mục gốc trên server (chỉ có khi tải về), để "Thử lại" biết đúng là tệp hay thư mục.</summary>
+        public RemoteItem Source { get; set; }
+
         public long TransferredBytes
         {
             get { return Interlocked.Read(ref _transferred); }
