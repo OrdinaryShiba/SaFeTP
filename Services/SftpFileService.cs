@@ -140,7 +140,7 @@ namespace SaFeTP.Services
             _sftp.SymbolicLink(target, link);
         }
 
-        protected override string ExecuteCommandCore(string command)
+        protected override string ExecuteCommandCore(string command, bool throwOnError)
         {
             // Dùng một kết nối SSH riêng (mở khi cần) để chạy lệnh shell.
             if (_ssh == null || !_ssh.IsConnected)
@@ -155,6 +155,11 @@ namespace SaFeTP.Services
             {
                 cmd.CommandTimeout = TimeSpan.FromMinutes(2);
                 var output = cmd.Execute();
+                if (throwOnError && cmd.ExitStatus != 0)
+                {
+                    throw new InvalidOperationException("Lệnh trên server thất bại: " +
+                        (string.IsNullOrWhiteSpace(cmd.Error) ? "mã lỗi " + cmd.ExitStatus : cmd.Error.Trim()));
+                }
                 if (cmd.ExitStatus != 0 && !string.IsNullOrEmpty(cmd.Error))
                 {
                     output += Environment.NewLine + cmd.Error;

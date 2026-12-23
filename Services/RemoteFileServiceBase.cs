@@ -53,7 +53,7 @@ namespace SaFeTP.Services
             throw new NotSupportedException(Profile.Protocol + " không hỗ trợ symbolic link.");
         }
 
-        protected virtual string ExecuteCommandCore(string command)
+        protected virtual string ExecuteCommandCore(string command, bool throwOnError)
         {
             throw new NotSupportedException(Profile.Protocol + " không hỗ trợ chạy lệnh trên server.");
         }
@@ -152,11 +152,11 @@ namespace SaFeTP.Services
             CreateSymbolicLinkCore(targetPath, linkPath);
         }
 
-        public string ExecuteCommand(string command)
+        public string ExecuteCommand(string command, bool throwOnError = false)
         {
             EnsureConnected();
             Log?.Write(LogLevel.Command, command);
-            var result = ExecuteCommandCore(command);
+            var result = ExecuteCommandCore(command, throwOnError);
             Log?.Write(LogLevel.Response, result);
             return result;
         }
