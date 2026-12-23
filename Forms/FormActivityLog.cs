@@ -52,13 +52,15 @@ namespace SaFeTP.Forms
         {
             if (_instance == null || _instance.IsDisposed) _instance = new FormActivityLog(log);
             _instance.Show();
+            if (_instance.WindowState == FormWindowState.Minimized) _instance.WindowState = FormWindowState.Normal;
             _instance.Activate();
         }
 
-        /// <summary>Bật/tắt: đang hiện thì ẩn, đang ẩn thì hiện.</summary>
+        /// <summary>Bật/tắt: đang hiện thì ẩn, đang ẩn hoặc đang thu nhỏ thì hiện.</summary>
         public static void Toggle(IActivityLog log)
         {
-            if (_instance != null && !_instance.IsDisposed && _instance.Visible) _instance.Hide();
+            if (_instance != null && !_instance.IsDisposed && _instance.Visible
+                && _instance.WindowState != FormWindowState.Minimized) _instance.Hide();
             else ShowSingleton(log);
         }
 
@@ -77,10 +79,14 @@ namespace SaFeTP.Forms
 
         private void Append(LogEntry entry)
         {
-            rtbLog.SelectionStart = rtbLog.TextLength;
+            // Nhớ vùng đang chọn: khi tắt tự cuộn, log mới không được làm mất đoạn người dùng đang bôi đen.
+            var start = rtbLog.SelectionStart;
+            var length = rtbLog.SelectionLength;
+            rtbLog.Select(rtbLog.TextLength, 0);
             rtbLog.SelectionColor = ColorFor(entry.Level);
             rtbLog.AppendText(entry + Environment.NewLine);
             if (chkAutoScroll.Checked) rtbLog.ScrollToCaret();
+            else rtbLog.Select(start, length);
         }
 
         private static Color ColorFor(LogLevel level)
