@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Text;
 using System.Windows.Forms;
 using SaFeTP.Models;
 
@@ -21,6 +22,7 @@ namespace SaFeTP.Forms
         private static readonly string[] Encodings = { "utf-8", "windows-1258", "iso-8859-1", "us-ascii", "shift_jis" };
         private readonly ConnectionDialogMode _mode;
         private bool _loading;
+        private Protocol _lastProtocol;
 
         public FormConnection() : this(new ConnectionProfile(), ConnectionDialogMode.Connect)
         {
@@ -54,6 +56,7 @@ namespace SaFeTP.Forms
         {
             _loading = true;
             cboProtocol.SelectedIndex = (int)Profile.Protocol;
+            _lastProtocol = Profile.Protocol;
             txtNickname.Text = Profile.Nickname;
             txtHost.Text = Profile.Host;
             numPort.Value = Profile.Port <= 0 ? Profile.Protocol.DefaultPort() : Profile.Port;
@@ -63,7 +66,9 @@ namespace SaFeTP.Forms
             txtKeyFile.Text = Profile.PrivateKeyPath;
             txtPath.Text = Profile.RemotePath;
             cboEncoding.Text = string.IsNullOrEmpty(Profile.EncodingName) ? "utf-8" : Profile.EncodingName;
-            chkSavePassword.Checked = Profile.SavePassword || _mode == ConnectionDialogMode.Bookmark;
+            // Bookmark mới (chưa có server) thì gợi ý lưu mật khẩu; bookmark đã có thì giữ đúng lựa chọn cũ.
+            chkSavePassword.Checked = Profile.SavePassword
+                || (_mode == ConnectionDialogMode.Bookmark && string.IsNullOrEmpty(Profile.Host));
             _loading = false;
             UpdateUi();
         }
@@ -109,7 +114,10 @@ namespace SaFeTP.Forms
         {
             if (!_loading && cboProtocol.SelectedItem != null)
             {
-                numPort.Value = ((ProtocolOption)cboProtocol.SelectedItem).Protocol.DefaultPort();
+                // Chỉ đổi cổng khi đang dùng cổng mặc định, để không ghi đè cổng người dùng tự nhập.
+                var protocol = ((ProtocolOption)cboProtocol.SelectedItem).Protocol;
+                if ((int)numPort.Value == _lastProtocol.DefaultPort()) numPort.Value = protocol.DefaultPort();
+                _lastProtocol = protocol;
             }
             UpdateUi();
         }
@@ -134,8 +142,10 @@ namespace SaFeTP.Forms
             var p = ReadProfile();
             string error = null;
             if (string.IsNullOrWhiteSpace(p.Host)) error = "Vui lòng nhập địa chỉ server.";
+            else if (!IsValidHost(p.Host)) error = "Địa chỉ server chỉ gồm tên miền hoặc IP, không kèm sftp://, tài khoản, đường dẫn hay khoảng trắng.";
             else if (p.AuthMethod != AuthMethod.Anonymous && string.IsNullOrWhiteSpace(p.Username)) error = "Vui lòng nhập tài khoản.";
             else if (p.AuthMethod == AuthMethod.PrivateKey && !System.IO.File.Exists(p.PrivateKeyPath)) error = "Không tìm thấy file private key.";
+            else if (!IsValidEncoding(p.EncodingName)) error = "Mã ký tự \"" + p.EncodingName + "\" không được hỗ trợ.";
 
             if (error != null)
             {
@@ -145,6 +155,24 @@ namespace SaFeTP.Forms
             }
             Profile = p;
             DialogResult = DialogResult.OK;
+        }
+
+        private static bool IsValidHost(string host)
+        {
+            return host.IndexOfAny(new[] { '/', '\\', '@', ' ', '\t' }) < 0;
+        }
+
+        private static bool IsValidEncoding(string name)
+        {
+            try
+            {
+                Encoding.GetEncoding(name);
+                return true;
+            }
+            catch (ArgumentException)
+            {
+                return false;
+            }
         }
 
         /// <summary>Phần tử của combobox, hiển thị tên đầy đủ của giao thức.</summary>
