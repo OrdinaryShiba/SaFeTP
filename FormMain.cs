@@ -1,11 +1,11 @@
-﻿using System;
-using System.Windows.Forms;
-using SaFeTP.Commands;
+﻿using SaFeTP.Commands;
 using SaFeTP.Core;
 using SaFeTP.Forms;
 using SaFeTP.Models;
 using SaFeTP.Services;
-
+using System;
+using System.Linq;
+using System.Windows.Forms;
 namespace SaFeTP
 {
     /// <summary>
@@ -127,7 +127,19 @@ namespace SaFeTP
             _app.Transfers.CancelAll();
             Application.Exit();
         }
+        protected override void OnFormClosing(FormClosingEventArgs e)
+        {
+            base.OnFormClosing(e);
+            var last = Application.OpenForms.OfType<FormMain>().Count() == 1;
+            if (e.CloseReason != CloseReason.UserClosing || !last || !_app.Transfers.HasActiveTransfers)
+                return;
 
+            if (MessageBox.Show(this, "Vẫn còn tệp đang truyền. Thoát và huỷ tất cả?", "Thoát",
+                    MessageBoxButtons.YesNo, MessageBoxIcon.Warning) == DialogResult.Yes)
+                _app.Transfers.CancelAll();
+            else
+                e.Cancel = true;
+        }
         protected override void OnFormClosed(FormClosedEventArgs e)
         {
             _app.Bookmarks.Changed -= Bookmarks_Changed;
