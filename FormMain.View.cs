@@ -238,6 +238,12 @@ namespace SaFeTP
         // ===================== Danh sách tệp =====================
         private void ShowDirectory()
         {
+            var newPath = _browser.IsConnected ? _browser.CurrentPath : null;
+            if (newPath != _shownPath && tStbSearch.Text.Length > 0)
+            {
+                tStbSearch.Clear();
+                return;
+            }
             var filter = tStbSearch.Text.Trim();
             var items = _browser.Items.Where(i => Settings.ShowHiddenFiles || !i.IsHidden);
             if (filter.Length > 0) items = items.Where(i => i.Name.IndexOf(filter, StringComparison.OrdinalIgnoreCase) >= 0);
